@@ -1,0 +1,1272 @@
+<!DOCTYPE html>
+<html lang="en-us">
+
+<head>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="generator" content="Source Themes Academic 4.6.3">
+
+  
+
+  
+  
+  
+  
+  
+    
+    
+    
+  
+  
+
+  <meta name="author" content="Peilong Li">
+
+  
+  
+  
+    
+  
+  <meta name="description" content="AI-written quiz questions can perform as well as expert-written ones, but they fail in predictable ways. Here is a routine for quizzes, handouts and slides that catches those failures, plus the accessibility deadlines worth knowing about.">
+
+  
+  <link rel="alternate" hreflang="en-us" href="https://Peilong.github.io/post/ai-series-4-course-materials/">
+
+  
+
+
+  
+  
+  
+  <meta name="theme-color" content="#2962ff">
+  
+
+  
+  
+  
+  
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.8.6/css/academicons.min.css" integrity="sha256-uFVgMKfistnJAfoCUQigIl+JfUaP47GrRKjf6CTPVmw=" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css" integrity="sha256-+N4/V/SbAFiW1MPBCXnfnP9QSN3+Keu+NlB+0ev/YKQ=" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.css" integrity="sha256-Vzbj7sDDS/woiFS3uNKo8eIuni59rjyNGtXfstRzStA=" crossorigin="anonymous">
+
+    
+    
+    
+      
+    
+    
+      
+      
+        
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.10/styles/github.min.css" crossorigin="anonymous" title="hl-light">
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.10/styles/dracula.min.css" crossorigin="anonymous" title="hl-dark" disabled>
+        
+      
+    
+
+    
+
+    
+
+  
+
+  
+  
+  
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat:400,700%7CRoboto:400,400italic,700%7CRoboto+Mono&display=swap">
+  
+
+  
+  
+  
+  
+  <link rel="stylesheet" href="/css/academic.css">
+
+  
+
+
+
+
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-VNGHD0MGZ7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+
+  function gtag() {
+      dataLayer.push(arguments);
+  }
+
+  function trackOutboundLink(url) {
+    gtag('event', 'click', {
+         'event_category': 'outbound',
+         'event_label': url,
+         'transport_type': 'beacon',
+         'event_callback': function () {
+           document.location = url;
+         }
+    });
+    console.debug("Outbound link clicked: " + url);
+  }
+
+  function onClickCallback(event) {
+    if ((event.target.tagName !== 'A') || (event.target.host === window.location.host)) {
+      return;
+    }
+    trackOutboundLink(event.target);  
+  }
+
+  gtag('js', new Date());
+  gtag('config', 'G-VNGHD0MGZ7', {});
+
+  
+  document.addEventListener('click', onClickCallback, false);
+</script>
+
+
+  
+
+
+  
+
+  <link rel="manifest" href="/index.webmanifest">
+  <link rel="icon" type="image/png" href="/img/icon-32.png">
+  <link rel="apple-touch-icon" type="image/png" href="/img/icon-192.png">
+
+  <link rel="canonical" href="https://Peilong.github.io/post/ai-series-4-course-materials/">
+
+  
+  
+  
+  
+    
+    
+  
+  
+  <meta property="twitter:card" content="summary">
+  
+  <meta property="twitter:site" content="@@LiPeilong">
+  <meta property="twitter:creator" content="@@LiPeilong">
+  
+  <meta property="og:site_name" content="Peilong Li">
+  <meta property="og:url" content="https://Peilong.github.io/post/ai-series-4-course-materials/">
+  <meta property="og:title" content="Course Materials You Can Trust: Quizzes, Handouts, Slides and Accessibility | Peilong Li">
+  <meta property="og:description" content="AI-written quiz questions can perform as well as expert-written ones, but they fail in predictable ways. Here is a routine for quizzes, handouts and slides that catches those failures, plus the accessibility deadlines worth knowing about."><meta property="og:image" content="https://Peilong.github.io/img/icon-192.png">
+  <meta property="twitter:image" content="https://Peilong.github.io/img/icon-192.png"><meta property="og:locale" content="en-us">
+  
+    
+      <meta property="article:published_time" content="2026-11-29T07:00:00-05:00">
+    
+    <meta property="article:modified_time" content="2026-11-29T07:00:00-05:00">
+  
+
+  
+
+
+    
+
+
+
+
+
+
+  
+
+
+
+
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://Peilong.github.io/post/ai-series-4-course-materials/"
+  },
+  "headline": "Course Materials You Can Trust: Quizzes, Handouts, Slides and Accessibility",
+  
+  "datePublished": "2026-11-29T07:00:00-05:00",
+  "dateModified": "2026-11-29T07:00:00-05:00",
+  
+  "author": {
+    "@type": "Person",
+    "name": "Peilong Li"
+  },
+  
+  "publisher": {
+    "@type": "Organization",
+    "name": "Peilong Li",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://Peilong.github.io/img/icon-512.png"
+    }
+  },
+  "description": "AI-written quiz questions can perform as well as expert-written ones, but they fail in predictable ways. Here is a routine for quizzes, handouts and slides that catches those failures, plus the accessibility deadlines worth knowing about."
+}
+</script>
+
+  
+
+  
+
+
+  
+
+
+  
+<style>
+   
+  #navbar-main { transition: background-color .2s ease, box-shadow .2s ease; }
+  body.dark #navbar-main,
+  body.dark #navbar-main .navbar-collapse { background-color: #21222c; }
+  body.dark #navbar-main { box-shadow: 0 1px 0 rgba(255,255,255,.08), 0 .125rem .5rem rgba(0,0,0,.35); }
+  body.dark #navbar-main .navbar-brand,
+  body.dark #navbar-main .navbar-brand:hover,
+  body.dark #navbar-main .navbar-brand:focus { color: #f8f8f2; }
+  body.dark #navbar-main .navbar-nav .nav-link,
+  body.dark #navbar-main .navbar-toggler { color: rgba(248,248,242,.78); }
+  body.dark #navbar-main .navbar-nav .nav-link:hover,
+  body.dark #navbar-main .navbar-nav .nav-link:focus,
+  body.dark #navbar-main .navbar-toggler:hover { color: #fff; }
+  body.dark #navbar-main .navbar-nav .nav-link.active { color: #82b1ff !important; }
+  body.dark #navbar-main .dropdown-menu,
+  body.dark #navbar-main .dropdown-item { background-color: #21222c !important; color: rgba(248,248,242,.85) !important; }
+  body.dark #navbar-main .dropdown-menu { border-color: rgba(255,255,255,.12); }
+  body.dark #navbar-main .dropdown-item:hover,
+  body.dark #navbar-main .dropdown-item:focus { background-color: #2c2e3b !important; color: #fff !important; }
+  body.dark #navbar-main .dropdown-item.active,
+  body.dark #navbar-main .i18n-active { color: #82b1ff !important; }
+
+  .newsletter-signup { margin: 2.5rem 0 1.5rem; padding: 1.25rem 1.5rem; border: 1px solid rgba(0,0,0,.12); border-radius: .5rem; background: rgba(0,0,0,.025); }
+  body.dark .newsletter-signup { border-color: rgba(255,255,255,.18); background: rgba(255,255,255,.04); }
+  .newsletter-signup .newsletter-title { margin: 0 0 .35rem; font-size: 1.2rem; }
+  .newsletter-signup .newsletter-blurb { font-size: .95rem; margin-bottom: .75rem; }
+  .newsletter-signup .btn-primary { color: #fff; }
+  .newsletter-signup .newsletter-note { font-size: .8rem; margin: .6rem 0 0; opacity: .8; }
+   
+  .visitor-map { margin: 0 auto 1.5rem; text-align: center; }
+  .visitor-map .visitor-map-title { margin: 0 0 .5rem; font-size: .75rem; letter-spacing: .02em; opacity: .75; }
+  .visitor-map .visitor-map-card { display: inline-block; position: relative; border-radius: .75rem; overflow: hidden;
+    background: #1c3352; box-shadow: 0 1px 3px rgba(28,51,82,.25); line-height: 0; }
+  .visitor-map #mapmyvisitors-widget { border: 0 !important; }
+   
+  .visitor-map .visitor-map-card::after { content: ""; position: absolute; left: 0; bottom: 0; width: 24px; height: 48px;
+    background: #1c3352; pointer-events: none; z-index: 2; }
+</style>
+
+
+  <title>Course Materials You Can Trust: Quizzes, Handouts, Slides and Accessibility | Peilong Li</title>
+
+</head>
+
+<body id="top" data-spy="scroll" data-offset="70" data-target="#TableOfContents" >
+
+  <aside class="search-results" id="search">
+  <div class="container">
+    <section class="search-header">
+
+      <div class="row no-gutters justify-content-between mb-3">
+        <div class="col-6">
+          <h1>Search</h1>
+        </div>
+        <div class="col-6 col-search-close">
+          <a class="js-search" href="#"><i class="fas fa-times-circle text-muted" aria-hidden="true"></i></a>
+        </div>
+      </div>
+
+      <div id="search-box">
+        
+        <input name="q" id="search-query" placeholder="Search..." autocapitalize="off"
+        autocomplete="off" autocorrect="off" spellcheck="false" type="search">
+        
+      </div>
+
+    </section>
+    <section class="section-search-results">
+
+      <div id="search-hits">
+        
+      </div>
+
+    </section>
+  </div>
+</aside>
+
+
+  
+
+<nav class="navbar navbar-expand-lg navbar-light compensate-for-scrollbar" id="navbar-main">
+  <div class="container">
+
+    
+    <div class="d-none d-lg-inline-flex">
+      <a class="navbar-brand" href="/">Peilong Li</a>
+    </div>
+    
+
+    
+    <button type="button" class="navbar-toggler" data-toggle="collapse"
+            data-target="#navbar-content" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
+    <span><i class="fas fa-bars"></i></span>
+    </button>
+    
+
+    
+    <div class="navbar-brand-mobile-wrapper d-inline-flex d-lg-none">
+      <a class="navbar-brand" href="/">Peilong Li</a>
+    </div>
+    
+
+    
+    
+    <div class="navbar-collapse main-menu-item collapse justify-content-start" id="navbar-content">
+
+      
+      <ul class="navbar-nav d-md-inline-flex">
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+        
+        
+        
+        
+        
+          
+          
+          
+            
+          
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/#about"><span>Home</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+        
+        
+        
+        
+        
+          
+          
+          
+            
+          
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/#grants"><span>Grants</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+        
+        
+        
+        
+        
+          
+          
+          
+            
+          
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/#awards"><span>Honor & Awards</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+        
+        
+        
+        
+        
+          
+          
+          
+            
+          
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/#service"><span>Service</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+        
+        
+        
+        
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/courses/"><span>Courses</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+        
+        
+        
+        
+        
+          
+          
+          
+            
+          
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/#publications"><span>Publications</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+        
+        
+        
+        
+        
+          
+          
+          
+            
+          
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/#posts"><span>Writing</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+            
+          
+        
+
+        
+        
+        
+        
+        
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="https://bluejayadal.github.io/" target="_blank" rel="noopener"><span>Research Lab</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+        
+        
+        
+        
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/games/"><span>Games</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+        
+        
+        
+        
+        
+          
+          
+          
+            
+          
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/#contact"><span>Contact</span></a>
+        </li>
+
+        
+        
+
+      
+
+        
+      </ul>
+    </div>
+
+    <ul class="nav-icons navbar-nav flex-row ml-auto d-flex pl-md-2">
+      
+      <li class="nav-item">
+        <a class="nav-link js-search" href="#"><i class="fas fa-search" aria-hidden="true"></i></a>
+      </li>
+      
+
+      
+      <li class="nav-item">
+        <a class="nav-link js-dark-toggle" href="#"><i class="fas fa-moon" aria-hidden="true"></i></a>
+      </li>
+      
+
+      
+
+    </ul>
+
+  </div>
+</nav>
+
+
+  
+
+<article class="article">
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+  
+  
+  
+<div class="article-container pt-3">
+  <h1>Course Materials You Can Trust: Quizzes, Handouts, Slides and Accessibility</h1>
+
+  
+  <p class="page-subtitle">Part 4 of 9 in AI at a Small College</p>
+  
+
+  
+    
+
+
+<div class="article-metadata">
+
+  
+  
+  
+  
+  <div>
+    
+
+
+
+  
+  <span><a href="/authors/admin/">Peilong Li</a></span>
+
+  </div>
+  
+  
+
+  
+  <span class="article-date">
+    
+    
+      
+    
+    Nov 29, 2026
+  </span>
+  
+
+  
+
+  
+  <span class="middot-divider"></span>
+  <span class="article-reading-time">
+    6 min read
+  </span>
+  
+
+  
+  
+  
+
+  
+  
+  <span class="middot-divider"></span>
+  <span class="article-categories">
+    <i class="fas fa-folder mr-1"></i><a href="/categories/ai-in-education/">AI in Education</a></span>
+  
+
+</div>
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+</div>
+
+
+
+  <div class="article-container">
+
+    <div class="article-style">
+      <p><em>Part 4 of 9 in the series <a href="/tags/ai-at-a-small-college/">AI at a Small College</a>.</em></p>
+<p>Can AI write a good quiz question? Recent studies say yes, often. In a study of 91 classes and about 1,700 students, AI-written questions refined through several rounds of critique performed comparably to expert-written exam questions when measured on real students. Another study found no significant difference between ChatGPT-written and human-written items.</p>
+<p>The same research shows <strong>predictable failure modes</strong>. In one study of 651 AI-generated multiple-choice questions, some had <strong>more than one correct answer</strong>, and some had a wrong option that <strong>gave away the right one</strong>. Quality also drops when one request tries to do too much: in a 2025 study of generated exercises, tasks covered every requested concept 94% of the time with one concept, but only 40% of the time with three.</p>
+<p>So the routine is simple: one concept per request, generate from your own material, and check for the known failures.</p>
+<h2 id="quizzes-and-question-banks">Quizzes and question banks</h2>
+<p>Use your course workspace from <a href="/post/ai-series-3-planning-a-course/">Part 3</a>, with your notes or the reading attached, and ask for a few questions at a time on <strong>one</strong> learning goal:</p>
+<pre><code class="language-text">Using ONLY the attached [lecture notes / chapter], write 4 multiple-choice questions on
+this single learning goal: &quot;[paste one learning goal]&quot;.
+For each question give:
+- the question and four options (A-D), exactly one correct;
+- the correct answer;
+- for EACH wrong option, the specific misunderstanding it represents;
+- the sentence from my material that supports the correct answer.
+Vary difficulty: one recall, two application, one that requires comparing or judging.
+Do not use &quot;all of the above&quot; or &quot;none of the above&quot;.
+</code></pre>
+<p>Asking for the misunderstanding behind each wrong option does two things. You can quickly spot a distractor that is accidentally correct. And the explanations can go straight into feedback, so students who pick that option learn what they missed.</p>
+<p>Before any question reaches students, run this five-point check:</p>
+<ol>
+<li><strong>Exactly one correct answer?</strong> Read each wrong option and ask, &ldquo;Could a strong student defend this?&rdquo;</li>
+<li><strong>No giveaways?</strong> Watch for a correct option that is noticeably longer or more precise, or that repeats words from the question.</li>
+<li><strong>Supported by your material?</strong> The quoted sentence should actually say what the question assumes.</li>
+<li><strong>Right difficulty?</strong> Would this distinguish a student who understands from one who memorized?</li>
+<li><strong>Any numbers, code, formulas or data worked out yourself?</strong> Don&rsquo;t trust AI arithmetic or code you have not run.</li>
+</ol>
+<p><strong>Getting questions into your LMS.</strong> Typing a few questions in by hand is fine. For larger banks, Canvas can import question files in a standard format called QTI, and Moodle imports formats called GIFT and Moodle XML. Ask your instructional technologist to set up a template once. Some colleges have also turned on Canvas&rsquo;s own AI question generator (IgniteAI Question Authoring, in preview since December 2025), which writes questions from your course content.</p>
+<p><strong>After the quiz, let the data improve it.</strong> Your LMS&rsquo;s quiz statistics show, for each question, how many students got it right and whether stronger students did better on it than weaker ones. Flag questions that are:</p>
+<ul>
+<li>nearly everyone right or nearly everyone wrong;</li>
+<li>answered no better by strong students than by weak ones;</li>
+<li>carrying a wrong option nobody chose.</li>
+</ul>
+<p>Paste the flagged question and its statistics (no student names) into your workspace and ask why it might be underperforming and how to revise it. A question bank improved this way gets better every term.</p>
+<h2 id="handouts-study-guides-and-slides">Handouts, study guides and slides</h2>
+<p>The same rules apply. Generate from your material, one section at a time, and check for errors.</p>
+<ul>
+<li><strong>Study guides and summaries:</strong> tools like NotebookLM can produce a summary, a study guide or practice questions from the sources you upload, with links back to the passages they used. Check those links. Edit for emphasis: the AI doesn&rsquo;t know what you stressed in class.</li>
+<li><strong>Worked examples</strong> (math, statistics, economics, chemistry, logic): ask for the solution first, then ask it to divide the solution into steps, then to explain each step for a beginner. Then <strong>work the problem yourself</strong>.</li>
+<li><strong>Slides:</strong> ask for an outline with one idea per slide and speaker notes, then build the deck in your usual tool (PowerPoint and Google Slides both have built-in AI options). Keep slides sparse and put the detail in the notes.</li>
+</ul>
+<h2 id="accessibility-ai-drafts-a-human-checks">Accessibility: AI drafts, a human checks</h2>
+<p>Accessibility is about to matter more:</p>
+<ul>
+<li><strong>Public colleges and universities</strong> must meet the WCAG 2.1 AA web accessibility standard. A federal rule sets the deadline for larger public institutions at <strong>April 26, 2027</strong>.</li>
+<li><strong>Private colleges</strong> are covered by other disability laws instead (ADA Title III and Section 504). If a college receives funding from the Department of Health and Human Services, such as NIH grants, a separate HHS rule requires the same standard by <strong>May 11, 2027</strong> for institutions with 15 or more employees. Your grants office can tell you whether that applies.</li>
+</ul>
+<p>Either way, the standard is the same, and AI makes the work faster.</p>
+<p><strong>Alt text for images and charts.</strong> Many images in course materials are public or internal information, so a licensed AI tool that can read images is a good fit:</p>
+<pre><code class="language-text">Write alt text (125 characters or fewer) for this image as used in a [course] slide about
+[topic]. Describe what matters for the learning goal, not decoration. If it is a chart,
+also write a long description (150 words or fewer) giving the axes, units, overall trend
+and key values. If the image is purely decorative, reply DECORATIVE.
+</code></pre>
+<p>Check every result. AI sometimes misreads chart values.</p>
+<p><strong>Captions and transcripts.</strong> Use the automatic captions in your video platform (for example Panopto, Kaltura, YouTube, Zoom or Teams), then correct them. Automatic captions most often get wrong:</p>
+<ul>
+<li>names;</li>
+<li>technical terms;</li>
+<li>formulas;</li>
+<li>words in other languages.</li>
+</ul>
+<p>Ten minutes of correction per lecture is typical once you know what to look for.</p>
+<p><strong>Scanned PDFs.</strong> A scanned page is an image, so screen readers cannot read it. Ask your library or accessibility office about OCR (text recognition). Where possible, put the content on an LMS page rather than in a PDF, because LMS pages are usually easier to make accessible.</p>
+<h2 id="try-it-this-week">Try it this week</h2>
+<ol>
+<li><strong>Pick one class meeting</strong> coming up and one learning goal for it.</li>
+<li><strong>Generate four questions</strong> with the prompt above.</li>
+<li><strong>Run the five-point check.</strong> Count how many questions you kept unchanged, edited or discarded, and write down how long it took.</li>
+<li><strong>Write alt text</strong> for three images in your next slide deck using the prompt above, and check each one.</li>
+</ol>
+<p>Next time: feedback and grading, where the evidence is most mixed, and how to tell whether AI is actually saving you time.</p>
+<p><em>Questions or a discipline-specific example to share? Write to me at lip AT etown DOT edu.</em></p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li>Isley et al., <a href="https://arxiv.org/abs/2508.08314">AI-generated assessment items compared with expert items</a> (2025)</li>
+<li>Bhandari et al., <a href="https://doaj.org/article/eac7a747885b4416ac405d13b03face0">ChatGPT-generated vs. human-written test items</a>, <em>Computers &amp; Education: AI</em> (2024)</li>
+<li>Doughty et al., <a href="https://arxiv.org/abs/2312.03173">GPT-4 multiple-choice questions aligned to learning objectives</a>, ACE 2024</li>
+<li>Jacobs et al., <a href="https://arxiv.org/abs/2503.11704">Generating programming tasks with multiple concepts</a> (2025)</li>
+<li>Instructure Community, <a href="https://community.instructure.com/en/discussion/664351/igniteai-question-authoring-for-quizzes">IgniteAI Question Authoring</a></li>
+<li>Federal Register, <a href="https://www.federalregister.gov/documents/2026/04/20/2026-07663/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web">DOJ ADA Title II compliance-date extension</a> (April 2026) and <a href="https://www.federalregister.gov/documents/2026/05/11/2026-09266/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web">HHS Section 504 compliance-date extension</a> (May 2026)</li>
+<li>EDUCAUSE Review, <a href="https://er.educause.edu/articles/2026/6/doj-and-hhs-extend-web-accessibility-deadlines-to-2027-2028">DOJ and HHS extend web accessibility deadlines</a> (2026)</li>
+</ul>
+
+    </div>
+
+    
+
+
+
+<div class="newsletter-signup">
+  <h3 class="newsletter-title">Get new posts by email</h3>
+  <p class="newsletter-blurb">An occasional email when I publish something new about teaching, research and AI. No spam; unsubscribe anytime.</p>
+  <form action="https://buttondown.com/api/emails/embed-subscribe/dr.li" method="post" target="popupwindow"
+        onsubmit="window.open('https://buttondown.com/dr.li', 'popupwindow')">
+    <input type="hidden" name="embed" value="1">
+    <div class="input-group">
+      <label for="bd-email-post" class="sr-only">Email address</label>
+      <input type="email" name="email" id="bd-email-post" class="form-control" placeholder="Your email address" required>
+      <div class="input-group-append">
+        <button type="submit" class="btn btn-primary">Subscribe</button>
+      </div>
+    </div>
+  </form>
+  <p class="newsletter-note">Powered by <a href="https://buttondown.com/dr.li" target="_blank" rel="noopener">Buttondown</a>. You can also follow by <a href="/post/index.xml">RSS</a>.</p>
+</div>
+
+
+
+    
+
+
+
+<div class="article-tags">
+  
+  <a class="badge badge-light" href="/tags/ai-at-a-small-college/">AI at a Small College</a>
+  
+  <a class="badge badge-light" href="/tags/ai-in-education/">AI in Education</a>
+  
+  <a class="badge badge-light" href="/tags/assessment/">Assessment</a>
+  
+  <a class="badge badge-light" href="/tags/accessibility/">Accessibility</a>
+  
+</div>
+
+
+
+<div class="share-box" aria-hidden="true">
+  <ul class="share">
+    
+      
+      
+      
+        
+      
+      
+      
+      <li>
+        <a href="https://twitter.com/intent/tweet?url=https://Peilong.github.io/post/ai-series-4-course-materials/&amp;text=Course%20Materials%20You%20Can%20Trust:%20Quizzes,%20Handouts,%20Slides%20and%20Accessibility" target="_blank" rel="noopener" class="share-btn-twitter">
+          <i class="fab fa-twitter"></i>
+        </a>
+      </li>
+    
+      
+      
+      
+        
+      
+      
+      
+      <li>
+        <a href="https://www.facebook.com/sharer.php?u=https://Peilong.github.io/post/ai-series-4-course-materials/&amp;t=Course%20Materials%20You%20Can%20Trust:%20Quizzes,%20Handouts,%20Slides%20and%20Accessibility" target="_blank" rel="noopener" class="share-btn-facebook">
+          <i class="fab fa-facebook"></i>
+        </a>
+      </li>
+    
+      
+      
+      
+        
+      
+      
+      
+      <li>
+        <a href="mailto:?subject=Course%20Materials%20You%20Can%20Trust:%20Quizzes,%20Handouts,%20Slides%20and%20Accessibility&amp;body=https://Peilong.github.io/post/ai-series-4-course-materials/" target="_blank" rel="noopener" class="share-btn-email">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </li>
+    
+      
+      
+      
+        
+      
+      
+      
+      <li>
+        <a href="https://www.linkedin.com/shareArticle?url=https://Peilong.github.io/post/ai-series-4-course-materials/&amp;title=Course%20Materials%20You%20Can%20Trust:%20Quizzes,%20Handouts,%20Slides%20and%20Accessibility" target="_blank" rel="noopener" class="share-btn-linkedin">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+      </li>
+    
+      
+      
+      
+        
+      
+      
+      
+      <li>
+        <a href="https://web.whatsapp.com/send?text=Course%20Materials%20You%20Can%20Trust:%20Quizzes,%20Handouts,%20Slides%20and%20Accessibility%20https://Peilong.github.io/post/ai-series-4-course-materials/" target="_blank" rel="noopener" class="share-btn-whatsapp">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+      </li>
+    
+      
+      
+      
+        
+      
+      
+      
+      <li>
+        <a href="https://service.weibo.com/share/share.php?url=https://Peilong.github.io/post/ai-series-4-course-materials/&amp;title=Course%20Materials%20You%20Can%20Trust:%20Quizzes,%20Handouts,%20Slides%20and%20Accessibility" target="_blank" rel="noopener" class="share-btn-weibo">
+          <i class="fab fa-weibo"></i>
+        </a>
+      </li>
+    
+  </ul>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+    
+  
+  
+
+
+
+
+
+
+  
+  
+  
+    
+  
+  
+  <div class="media author-card content-widget-hr">
+    
+      
+      <img class="portrait mr-3" src="/authors/admin/avatar_hufe1ba004fc55819fb0b1d7b69cf32efd_94451_250x250_fill_q90_lanczos_center.jpg" alt="Avatar">
+    
+
+    <div class="media-body">
+      <h5 class="card-title"><a href="https://Peilong.github.io/">Peilong Li</a></h5>
+      <h6 class="card-subtitle">Associate Professor</h6>
+      <p class="card-text">Dr. Peilong Li is an Associate Professor of Computer Science at Elizabethtown College.</p>
+      <ul class="network-icon" aria-hidden="true">
+  
+    
+    
+    
+      
+    
+    
+    
+    
+    
+      
+    
+    <li>
+      <a href="/#contact" >
+        <i class="fas fa-envelope"></i>
+      </a>
+    </li>
+  
+    
+    
+    
+      
+    
+    
+    
+    
+    
+      
+    
+    <li>
+      <a href="https://twitter.com/LiPeilong" target="_blank" rel="noopener">
+        <i class="fab fa-twitter"></i>
+      </a>
+    </li>
+  
+    
+    
+    
+    
+    
+    
+    
+      
+    
+    <li>
+      <a href="https://scholar.google.com/citations?user=wFIBx94AAAAJ&amp;hl=en" target="_blank" rel="noopener">
+        <i class="ai ai-google-scholar"></i>
+      </a>
+    </li>
+  
+    
+    
+    
+      
+    
+    
+    
+    
+    
+      
+    
+    <li>
+      <a href="https://github.com/Peilong" target="_blank" rel="noopener">
+        <i class="fab fa-github"></i>
+      </a>
+    </li>
+  
+    
+    
+    
+    
+    
+    
+    
+      
+    
+    <li>
+      <a href="/files/cv.pdf" >
+        <i class="ai ai-cv"></i>
+      </a>
+    </li>
+  
+</ul>
+
+    </div>
+  </div>
+
+
+
+
+
+
+
+
+
+  
+  
+  <div class="article-widget content-widget-hr">
+    <h3>Related</h3>
+    <ul>
+      
+      <li><a href="/post/ai-series-3-planning-a-course/">Planning a Course with AI: From Learning Goals to a First-Draft Syllabus</a></li>
+      
+      <li><a href="/post/ai-series-2-before-you-paste/">Before You Paste: Student Privacy and Choosing the Right AI Tool</a></li>
+      
+      <li><a href="/post/ai-series-1-let-ai-draft-you-decide/">Let AI Draft, You Decide: Where AI Actually Saves Faculty and Staff Time</a></li>
+      
+      <li><a href="/post/teaching-cs-with-coding-agents/">Coding Agents in the Small-College CS Classroom</a></li>
+      
+    </ul>
+  </div>
+  
+
+
+
+  </div>
+</article>
+
+      
+
+    
+    
+
+    
+    
+    
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js" integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.imagesloaded/4.1.4/imagesloaded.pkgd.min.js" integrity="sha256-lqvxZrPLtfffUl2G/e7szqSvPBILGbwmsGE1MKlOi0Q=" crossorigin="anonymous"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.isotope/3.0.6/isotope.pkgd.min.js" integrity="sha256-CBrpuqrMhXwcLLUd5tvQ4euBHCdh7wGlDfNz8vbu/iI=" crossorigin="anonymous"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.js" integrity="sha256-yt2kYMy0w8AbtF89WXb2P1rfjcP/HTHLT7097U8Y5b8=" crossorigin="anonymous"></script>
+
+      
+
+      
+        
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.10/highlight.min.js" integrity="sha256-1zu+3BnLYV9LdiY85uXMzii3bdrkelyp37e0ZyTAQh0=" crossorigin="anonymous"></script>
+        
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.10/languages/r.min.js"></script>
+        
+      
+
+      
+      
+    
+
+    
+    
+
+    
+    
+    <script>const code_highlighting = true;</script>
+    
+
+    
+    
+    
+    
+    
+    
+    <script>
+      const search_config = {"indexURI":"/index.json","minLength":1,"threshold":0.3};
+      const i18n = {"no_results":"No results found","placeholder":"Search...","results":"results found"};
+      const content_type = {
+        'post': "Posts",
+        'project': "Projects",
+        'publication' : "Publications",
+        'talk' : "Talks"
+        };
+    </script>
+    
+
+    
+    
+
+    
+    
+    <script id="search-hit-fuse-template" type="text/x-template">
+      <div class="search-hit" id="summary-{{key}}">
+      <div class="search-hit-content">
+        <div class="search-hit-name">
+          <a href="{{relpermalink}}">{{title}}</a>
+          <div class="article-metadata search-hit-type">{{type}}</div>
+          <p class="search-hit-description">{{snippet}}</p>
+        </div>
+      </div>
+      </div>
+    </script>
+    
+
+    
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/fuse.js/3.2.1/fuse.min.js" integrity="sha256-VzgmKYmhsGNNN4Ph1kMW+BjoYJM2jV5i4IlFoeZA9XI=" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mark.js/8.11.1/jquery.mark.min.js" integrity="sha256-4HLtjeVgH0eIB3aZ9mLYF6E8oU5chNdjU6p6rrXpl9U=" crossorigin="anonymous"></script>
+    
+
+    
+    
+
+    
+    
+
+    
+    
+    
+    
+    
+    
+    
+    
+    
+      
+    
+    
+    
+    
+    <script src="/js/academic.min.3227ab49eed49815d1b4ba40154f74e7.js"></script>
+
+    
+
+
+
+
+
+
+  
+  
+  <div class="container">
+    <footer class="site-footer">
+  
+<div class="visitor-map" aria-label="Map of where visitors to this site come from">
+  <p class="visitor-map-title">Visitors from around the world</p>
+  <div class="visitor-map-card">
+    <script type="text/javascript" id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?cl=3d6d9e&w=260&t=m&d=plfo7kxgDuGVyltSxPSIaaKelcsH_Ii7IP52datxGys&co=1c3352&cmo=8cbde6&ct=ffffff&cmn=ffffff"></script>
+  </div>
+</div>
+
+
+
+  
+
+  <p class="powered-by">
+    © 2026 Peilong Li &middot; 
+
+    Powered by the
+    <a href="https://www.etown.edu" target="_blank" rel="noopener">BlueJay</a> spirit. 
+
+    
+    <span class="float-right" aria-hidden="true">
+      <a href="#" class="back-to-top">
+        <span class="button_icon">
+          <i class="fas fa-chevron-up fa-2x"></i>
+        </span>
+      </a>
+    </span>
+    
+  </p>
+</footer>
+
+  </div>
+  
+
+  
+<div id="modal" class="modal fade" role="dialog">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Cite</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+        <pre><code class="tex hljs"></code></pre>
+      </div>
+      <div class="modal-footer">
+        <a class="btn btn-outline-primary my-1 js-copy-cite" href="#" target="_blank">
+          <i class="fas fa-copy"></i> Copy
+        </a>
+        <a class="btn btn-outline-primary my-1 js-download-cite" href="#" target="_blank">
+          <i class="fas fa-download"></i> Download
+        </a>
+        <div id="modal-error"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

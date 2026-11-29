@@ -5,12 +5,102 @@
     <link>https://Peilong.github.io/categories/ai-in-education/</link>
       <atom:link href="https://Peilong.github.io/categories/ai-in-education/index.xml" rel="self" type="application/rss+xml" />
     <description>AI in Education</description>
-    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>© 2026 Peilong Li</copyright><lastBuildDate>Fri, 27 Nov 2026 07:00:00 -0500</lastBuildDate>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>© 2026 Peilong Li</copyright><lastBuildDate>Sun, 29 Nov 2026 07:00:00 -0500</lastBuildDate>
     <image>
       <url>https://Peilong.github.io/img/icon-192.png</url>
       <title>AI in Education</title>
       <link>https://Peilong.github.io/categories/ai-in-education/</link>
     </image>
+    
+    <item>
+      <title>Course Materials You Can Trust: Quizzes, Handouts, Slides and Accessibility</title>
+      <link>https://Peilong.github.io/post/ai-series-4-course-materials/</link>
+      <pubDate>Sun, 29 Nov 2026 07:00:00 -0500</pubDate>
+      <guid>https://Peilong.github.io/post/ai-series-4-course-materials/</guid>
+      <description>&lt;p&gt;&lt;em&gt;Part 4 of 9 in the series &lt;a href=&#34;https://Peilong.github.io/tags/ai-at-a-small-college/&#34;&gt;AI at a Small College&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Can AI write a good quiz question? Recent studies say yes, often. In a study of 91 classes and about 1,700 students, AI-written questions refined through several rounds of critique performed comparably to expert-written exam questions when measured on real students. Another study found no significant difference between ChatGPT-written and human-written items.&lt;/p&gt;
+&lt;p&gt;The same research shows &lt;strong&gt;predictable failure modes&lt;/strong&gt;. In one study of 651 AI-generated multiple-choice questions, some had &lt;strong&gt;more than one correct answer&lt;/strong&gt;, and some had a wrong option that &lt;strong&gt;gave away the right one&lt;/strong&gt;. Quality also drops when one request tries to do too much: in a 2025 study of generated exercises, tasks covered every requested concept 94% of the time with one concept, but only 40% of the time with three.&lt;/p&gt;
+&lt;p&gt;So the routine is simple: one concept per request, generate from your own material, and check for the known failures.&lt;/p&gt;
+&lt;h2 id=&#34;quizzes-and-question-banks&#34;&gt;Quizzes and question banks&lt;/h2&gt;
+&lt;p&gt;Use your course workspace from &lt;a href=&#34;https://Peilong.github.io/post/ai-series-3-planning-a-course/&#34;&gt;Part 3&lt;/a&gt;, with your notes or the reading attached, and ask for a few questions at a time on &lt;strong&gt;one&lt;/strong&gt; learning goal:&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&#34;language-text&#34;&gt;Using ONLY the attached [lecture notes / chapter], write 4 multiple-choice questions on
+this single learning goal: &amp;quot;[paste one learning goal]&amp;quot;.
+For each question give:
+- the question and four options (A-D), exactly one correct;
+- the correct answer;
+- for EACH wrong option, the specific misunderstanding it represents;
+- the sentence from my material that supports the correct answer.
+Vary difficulty: one recall, two application, one that requires comparing or judging.
+Do not use &amp;quot;all of the above&amp;quot; or &amp;quot;none of the above&amp;quot;.
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Asking for the misunderstanding behind each wrong option does two things. You can quickly spot a distractor that is accidentally correct. And the explanations can go straight into feedback, so students who pick that option learn what they missed.&lt;/p&gt;
+&lt;p&gt;Before any question reaches students, run this five-point check:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Exactly one correct answer?&lt;/strong&gt; Read each wrong option and ask, &amp;ldquo;Could a strong student defend this?&amp;rdquo;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;No giveaways?&lt;/strong&gt; Watch for a correct option that is noticeably longer or more precise, or that repeats words from the question.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Supported by your material?&lt;/strong&gt; The quoted sentence should actually say what the question assumes.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Right difficulty?&lt;/strong&gt; Would this distinguish a student who understands from one who memorized?&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Any numbers, code, formulas or data worked out yourself?&lt;/strong&gt; Don&amp;rsquo;t trust AI arithmetic or code you have not run.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;&lt;strong&gt;Getting questions into your LMS.&lt;/strong&gt; Typing a few questions in by hand is fine. For larger banks, Canvas can import question files in a standard format called QTI, and Moodle imports formats called GIFT and Moodle XML. Ask your instructional technologist to set up a template once. Some colleges have also turned on Canvas&amp;rsquo;s own AI question generator (IgniteAI Question Authoring, in preview since December 2025), which writes questions from your course content.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;After the quiz, let the data improve it.&lt;/strong&gt; Your LMS&amp;rsquo;s quiz statistics show, for each question, how many students got it right and whether stronger students did better on it than weaker ones. Flag questions that are:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;nearly everyone right or nearly everyone wrong;&lt;/li&gt;
+&lt;li&gt;answered no better by strong students than by weak ones;&lt;/li&gt;
+&lt;li&gt;carrying a wrong option nobody chose.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Paste the flagged question and its statistics (no student names) into your workspace and ask why it might be underperforming and how to revise it. A question bank improved this way gets better every term.&lt;/p&gt;
+&lt;h2 id=&#34;handouts-study-guides-and-slides&#34;&gt;Handouts, study guides and slides&lt;/h2&gt;
+&lt;p&gt;The same rules apply. Generate from your material, one section at a time, and check for errors.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Study guides and summaries:&lt;/strong&gt; tools like NotebookLM can produce a summary, a study guide or practice questions from the sources you upload, with links back to the passages they used. Check those links. Edit for emphasis: the AI doesn&amp;rsquo;t know what you stressed in class.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Worked examples&lt;/strong&gt; (math, statistics, economics, chemistry, logic): ask for the solution first, then ask it to divide the solution into steps, then to explain each step for a beginner. Then &lt;strong&gt;work the problem yourself&lt;/strong&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Slides:&lt;/strong&gt; ask for an outline with one idea per slide and speaker notes, then build the deck in your usual tool (PowerPoint and Google Slides both have built-in AI options). Keep slides sparse and put the detail in the notes.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;accessibility-ai-drafts-a-human-checks&#34;&gt;Accessibility: AI drafts, a human checks&lt;/h2&gt;
+&lt;p&gt;Accessibility is about to matter more:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Public colleges and universities&lt;/strong&gt; must meet the WCAG 2.1 AA web accessibility standard. A federal rule sets the deadline for larger public institutions at &lt;strong&gt;April 26, 2027&lt;/strong&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Private colleges&lt;/strong&gt; are covered by other disability laws instead (ADA Title III and Section 504). If a college receives funding from the Department of Health and Human Services, such as NIH grants, a separate HHS rule requires the same standard by &lt;strong&gt;May 11, 2027&lt;/strong&gt; for institutions with 15 or more employees. Your grants office can tell you whether that applies.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Either way, the standard is the same, and AI makes the work faster.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Alt text for images and charts.&lt;/strong&gt; Many images in course materials are public or internal information, so a licensed AI tool that can read images is a good fit:&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&#34;language-text&#34;&gt;Write alt text (125 characters or fewer) for this image as used in a [course] slide about
+[topic]. Describe what matters for the learning goal, not decoration. If it is a chart,
+also write a long description (150 words or fewer) giving the axes, units, overall trend
+and key values. If the image is purely decorative, reply DECORATIVE.
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Check every result. AI sometimes misreads chart values.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Captions and transcripts.&lt;/strong&gt; Use the automatic captions in your video platform (for example Panopto, Kaltura, YouTube, Zoom or Teams), then correct them. Automatic captions most often get wrong:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;names;&lt;/li&gt;
+&lt;li&gt;technical terms;&lt;/li&gt;
+&lt;li&gt;formulas;&lt;/li&gt;
+&lt;li&gt;words in other languages.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Ten minutes of correction per lecture is typical once you know what to look for.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Scanned PDFs.&lt;/strong&gt; A scanned page is an image, so screen readers cannot read it. Ask your library or accessibility office about OCR (text recognition). Where possible, put the content on an LMS page rather than in a PDF, because LMS pages are usually easier to make accessible.&lt;/p&gt;
+&lt;h2 id=&#34;try-it-this-week&#34;&gt;Try it this week&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Pick one class meeting&lt;/strong&gt; coming up and one learning goal for it.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Generate four questions&lt;/strong&gt; with the prompt above.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Run the five-point check.&lt;/strong&gt; Count how many questions you kept unchanged, edited or discarded, and write down how long it took.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Write alt text&lt;/strong&gt; for three images in your next slide deck using the prompt above, and check each one.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Next time: feedback and grading, where the evidence is most mixed, and how to tell whether AI is actually saving you time.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Questions or a discipline-specific example to share? Write to me at lip AT etown DOT edu.&lt;/em&gt;&lt;/p&gt;
+&lt;h2 id=&#34;sources&#34;&gt;Sources&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Isley et al., &lt;a href=&#34;https://arxiv.org/abs/2508.08314&#34;&gt;AI-generated assessment items compared with expert items&lt;/a&gt; (2025)&lt;/li&gt;
+&lt;li&gt;Bhandari et al., &lt;a href=&#34;https://doaj.org/article/eac7a747885b4416ac405d13b03face0&#34;&gt;ChatGPT-generated vs. human-written test items&lt;/a&gt;, &lt;em&gt;Computers &amp;amp; Education: AI&lt;/em&gt; (2024)&lt;/li&gt;
+&lt;li&gt;Doughty et al., &lt;a href=&#34;https://arxiv.org/abs/2312.03173&#34;&gt;GPT-4 multiple-choice questions aligned to learning objectives&lt;/a&gt;, ACE 2024&lt;/li&gt;
+&lt;li&gt;Jacobs et al., &lt;a href=&#34;https://arxiv.org/abs/2503.11704&#34;&gt;Generating programming tasks with multiple concepts&lt;/a&gt; (2025)&lt;/li&gt;
+&lt;li&gt;Instructure Community, &lt;a href=&#34;https://community.instructure.com/en/discussion/664351/igniteai-question-authoring-for-quizzes&#34;&gt;IgniteAI Question Authoring&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Federal Register, &lt;a href=&#34;https://www.federalregister.gov/documents/2026/04/20/2026-07663/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web&#34;&gt;DOJ ADA Title II compliance-date extension&lt;/a&gt; (April 2026) and &lt;a href=&#34;https://www.federalregister.gov/documents/2026/05/11/2026-09266/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web&#34;&gt;HHS Section 504 compliance-date extension&lt;/a&gt; (May 2026)&lt;/li&gt;
+&lt;li&gt;EDUCAUSE Review, &lt;a href=&#34;https://er.educause.edu/articles/2026/6/doj-and-hhs-extend-web-accessibility-deadlines-to-2027-2028&#34;&gt;DOJ and HHS extend web accessibility deadlines&lt;/a&gt; (2026)&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+    </item>
     
     <item>
       <title>Planning a Course with AI: From Learning Goals to a First-Draft Syllabus</title>
