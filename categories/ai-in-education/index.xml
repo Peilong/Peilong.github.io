@@ -5,12 +5,94 @@
     <link>https://Peilong.github.io/categories/ai-in-education/</link>
       <atom:link href="https://Peilong.github.io/categories/ai-in-education/index.xml" rel="self" type="application/rss+xml" />
     <description>AI in Education</description>
-    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>© 2026 Peilong Li</copyright><lastBuildDate>Sun, 29 Nov 2026 07:00:00 -0500</lastBuildDate>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>© 2026 Peilong Li</copyright><lastBuildDate>Tue, 01 Dec 2026 07:00:00 -0500</lastBuildDate>
     <image>
       <url>https://Peilong.github.io/img/icon-192.png</url>
       <title>AI in Education</title>
       <link>https://Peilong.github.io/categories/ai-in-education/</link>
     </image>
+    
+    <item>
+      <title>Feedback and Grading: Where AI Helps and Where It Slows You Down</title>
+      <link>https://Peilong.github.io/post/ai-series-5-feedback-and-grading/</link>
+      <pubDate>Tue, 01 Dec 2026 07:00:00 -0500</pubDate>
+      <guid>https://Peilong.github.io/post/ai-series-5-feedback-and-grading/</guid>
+      <description>&lt;p&gt;&lt;em&gt;Part 5 of 9 in the series &lt;a href=&#34;https://Peilong.github.io/tags/ai-at-a-small-college/&#34;&gt;AI at a Small College&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Grading is where most of us would most like help, and where the research says to be most careful. Here is what recent studies found:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Drafts can slow you down.&lt;/strong&gt; In a randomized study presented at the 2025 SIGCSE computing-education conference, teaching assistants given AI-drafted feedback took &lt;em&gt;significantly longer&lt;/em&gt; than those who wrote their own. Some trusted the drafts and missed the AI&amp;rsquo;s mistakes, and student test scores did not improve.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;AI feedback can mislead.&lt;/strong&gt; In another 2025 study, AI feedback on students&amp;rsquo; plain-English explanations sometimes reinforced their misconceptions.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Agreement with teachers is only moderate.&lt;/strong&gt; Across four years of an introductory course, the best AI model reached only moderate agreement with teachers&amp;rsquo; grades.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Teachers disagree too.&lt;/strong&gt; In one experiment, 28 graders could not agree on grades for the same 40 assignments.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Specific rubrics help a lot.&lt;/strong&gt; When each question had its own detailed rubric, AI scores tracked human scores closely.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The lesson is not &amp;ldquo;never use AI for feedback&amp;rdquo;. It is: &lt;strong&gt;the rubric decides, AI drafts the words, and a person assigns the grade.&lt;/strong&gt; Then measure whether it actually helps you.&lt;/p&gt;
+&lt;h2 id=&#34;step-1-make-the-rubric-specific&#34;&gt;Step 1: Make the rubric specific&lt;/h2&gt;
+&lt;p&gt;A vague rubric produces vague AI feedback, and vague human feedback too. For your next assignment, write each rubric row as observable features at each level, not adjectives.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Weak:&lt;/strong&gt; &amp;ldquo;Strong argument.&amp;rdquo;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Better:&lt;/strong&gt; &amp;ldquo;States a claim in the first paragraph; supports it with at least two pieces of evidence from the assigned sources; addresses one counterargument.&amp;rdquo;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;AI can help you draft a rubric from your assignment prompt and learning goals. You decide what each level means.&lt;/p&gt;
+&lt;h2 id=&#34;step-2-calibrate-before-you-grade&#34;&gt;Step 2: Calibrate before you grade&lt;/h2&gt;
+&lt;p&gt;Before a big assignment, grade the same five to ten submissions with your co-instructors or TAs, with names removed. If you like, add an AI draft as one more &amp;ldquo;grader&amp;rdquo;. Discuss where you disagreed and tighten the rubric. Research on grading consistency shows that this kind of session helps whether or not AI is involved. It is also the cheapest way to see how the AI reads your rubric.&lt;/p&gt;
+&lt;h2 id=&#34;step-3-use-ai-for-the-words-not-the-grade&#34;&gt;Step 3: Use AI for the words, not the grade&lt;/h2&gt;
+&lt;p&gt;With an approved tool (&lt;a href=&#34;https://Peilong.github.io/post/ai-series-2-before-you-paste/&#34;&gt;Part 2&lt;/a&gt;) and with names and IDs removed from the submission, ask for short feedback tied to rubric rows:&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&#34;language-text&#34;&gt;Here is my rubric (pasted) and a student submission with the name removed.
+For each rubric row, write ONE or TWO sentences of feedback addressed to the student:
+first what the work does well (quote a short phrase from it), then the single most
+useful next step. Do not assign a score or grade. Do not comment on anything outside
+the rubric. If you are unsure whether the work meets a criterion, say &amp;quot;[INSTRUCTOR CHECK]&amp;quot;.
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Then read the submission yourself, assign the grade, and edit the feedback until it says what you would say. Keep the AI&amp;rsquo;s sentences short and tied to rubric rows. Long, open-ended AI commentary is what slowed reviewers down in the study above.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;A faster alternative many faculty prefer: a feedback bank.&lt;/strong&gt; Before grading, give the AI your rubric and the assignment prompt and ask for 3–4 comment templates per rubric row and level. Edit them once. While grading, pick and adjust from your bank. No student work goes into AI at all, and you stay in control of every comment.&lt;/p&gt;
+&lt;h2 id=&#34;tools-built-for-parts-of-this&#34;&gt;Tools built for parts of this&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Paper exams and worksheets:&lt;/strong&gt; Gradescope&amp;rsquo;s AI-assisted answer grouping clusters similar answers on fixed-template assignments, so you grade each group once. The instructor reviews every group. Turnitin, which makes Gradescope, states plainly that the AI &amp;ldquo;does not autograde&amp;rdquo;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Problems with right answers&lt;/strong&gt; (computation, code, short numeric answers): automatic checking (built-in LMS quiz questions, or autograders in programming courses) is more reliable than any AI judgment. Save your time for the parts that need a person.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;course-evaluations-faster-themes-checked-quotes&#34;&gt;Course evaluations: faster themes, checked quotes&lt;/h2&gt;
+&lt;p&gt;Reading course-evaluation comments for themes is a task where AI clearly saves time: in one study, about 10–15 minutes against 27 minutes by hand. The agreement with human readers was uneven, though, so use this routine:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Remove names&lt;/strong&gt;, including your own and TAs&amp;rsquo;, and any identifying details.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Be careful with small classes.&lt;/strong&gt; In a seminar of 12, writing style and project topics can identify students. Keep those comments on your college&amp;rsquo;s most protected tool, or read them yourself.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Run the analysis twice and keep only the themes that appear both times.&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Verify every quoted comment&lt;/strong&gt; against the original before you rely on it.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;pre&gt;&lt;code class=&#34;language-text&#34;&gt;Here are anonymous course-evaluation comments. Identify up to 6 themes. For each theme:
+a one-sentence description, how many comments mention it, and 2 short quotes copied
+EXACTLY from the comments. Separate praise, criticism and suggestions. Do not infer
+anything about who wrote a comment.
+&lt;/code&gt;&lt;/pre&gt;
+&lt;h2 id=&#34;step-4-measure-then-decide&#34;&gt;Step 4: Measure, then decide&lt;/h2&gt;
+&lt;p&gt;Because the evidence is mixed, your own numbers matter most. For one assignment:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Grade five submissions your usual way and time each one.&lt;/li&gt;
+&lt;li&gt;Grade five with your chosen AI routine (feedback bank or drafts) and time each one, including checking.&lt;/li&gt;
+&lt;li&gt;Compare the minutes, and also the quality: would a student learn more from one set of comments than the other?&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;If AI made you slower or your feedback worse, stop using it for that task. That is useful knowledge, not wasted effort.&lt;/p&gt;
+&lt;h2 id=&#34;try-it-this-week&#34;&gt;Try it this week&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Pick an assignment&lt;/strong&gt; you will grade in the next two weeks.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Rewrite one rubric row&lt;/strong&gt; as observable features at each level.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Build a feedback bank&lt;/strong&gt; for that row with AI, and edit it.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Run the five-and-five timing comparison above&lt;/strong&gt;, and write down the result.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Next time: an AI tutor for every student, and how to stop it from simply giving away answers.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Tried a routine that worked, or one that didn&amp;rsquo;t? I&amp;rsquo;d like to hear about it: lip AT etown DOT edu.&lt;/em&gt;&lt;/p&gt;
+&lt;h2 id=&#34;sources&#34;&gt;Sources&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Ahmed et al., &lt;a href=&#34;https://www.comp.nus.edu.sg/~bleong/publications/sigcse25-AI-augmented%20TAs.pdf&#34;&gt;Augmenting teaching assistants with AI for CS1 programming feedback&lt;/a&gt;, SIGCSE 2025&lt;/li&gt;
+&lt;li&gt;Kerslake et al., &lt;a href=&#34;https://sigcse2025.sigcse.org/details/sigcse-ts-2025-Papers/68/Exploring-Student-Reactions-to-LLM-Generated-Feedback-on-Explain-in-Plain-English-Pro&#34;&gt;Student reactions to LLM-generated feedback on &amp;ldquo;Explain in Plain English&amp;rdquo; problems&lt;/a&gt;, SIGCSE 2025&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://arxiv.org/html/2509.26483v1&#34;&gt;Four years of LLM grading in an introductory course&lt;/a&gt; (2025)&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.arxiv.org/pdf/2409.12967&#34;&gt;Human graders&amp;rsquo; agreement on CS1 assignments&lt;/a&gt; (2024)&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://arxiv.org/html/2503.23989v1&#34;&gt;Question-specific rubrics and LLM grading&lt;/a&gt; (2025)&lt;/li&gt;
+&lt;li&gt;Gradescope, &lt;a href=&#34;https://guides.gradescope.com/hc/en-us/articles/24838908062093&#34;&gt;AI-assisted answer groups&lt;/a&gt;; Turnitin, &lt;a href=&#34;https://turnitin.com/blog/design-principles-of-ai-assisted-grading&#34;&gt;design principles of AI-assisted grading&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;BMC Medical Education, &lt;a href=&#34;https://bmcmededuc.biomedcentral.com/articles/10.1186/s12909-024-05316-2&#34;&gt;AI analysis of course-evaluation comments&lt;/a&gt; (2024); University at Buffalo, &lt;a href=&#34;https://researchconnect.buffalo.edu/en/publications/llm-sentiment-quantification-reveals-selective-alignment-with-hum/&#34;&gt;selective alignment of LLM sentiment with human raters&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+    </item>
     
     <item>
       <title>Course Materials You Can Trust: Quizzes, Handouts, Slides and Accessibility</title>
