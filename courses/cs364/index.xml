@@ -130,7 +130,11 @@
 &lt;/tr&gt;
 &lt;/tbody&gt;
 &lt;/table&gt;
-&lt;pre&gt;&lt;code class=&#34;language-Note&#34;&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;div class=&#34;alert alert-note&#34;&gt;
+  &lt;div&gt;
+    Note that Canvas does not offer accurate calculation of your final weighted grade (e.g. the two midterm exams do not weigh equally), so students must compute their average by using the Canvas scores with the weights listed above.
+  &lt;/div&gt;
+&lt;/div&gt;
 &lt;h2 id=&#34;in-class-team-labs&#34;&gt;In-class Team Labs&lt;/h2&gt;
 &lt;p&gt;All labs are to be done in class, with the assistance of the instructor. Students are required to form a team of two to solve the lab assignments together. Each assignment will be given near the beginning of a class, and the lab report is due within 7 days, then after that, no submission is accepted. To receive full credits, students must take proper screenshots of the working lab and provide detailed answers to each question. Partial credit will be awarded based on the understanding of the material demonstrated by the student’s report.&lt;/p&gt;
 &lt;h2 id=&#34;individual-homework&#34;&gt;Individual Homework&lt;/h2&gt;
