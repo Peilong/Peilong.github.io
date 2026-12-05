@@ -5,12 +5,123 @@
     <link>https://Peilong.github.io/post/</link>
       <atom:link href="https://Peilong.github.io/post/index.xml" rel="self" type="application/rss+xml" />
     <description>Writing</description>
-    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>© 2026 Peilong Li</copyright><lastBuildDate>Thu, 03 Dec 2026 07:00:00 -0500</lastBuildDate>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>© 2026 Peilong Li</copyright><lastBuildDate>Sat, 05 Dec 2026 07:00:00 -0500</lastBuildDate>
     <image>
       <url>https://Peilong.github.io/img/icon-192.png</url>
       <title>Writing</title>
       <link>https://Peilong.github.io/post/</link>
     </image>
+    
+    <item>
+      <title>AI for Faculty Advisors: Meeting Prep Without Risking Student Records</title>
+      <link>https://Peilong.github.io/post/ai-series-7-advising/</link>
+      <pubDate>Sat, 05 Dec 2026 07:00:00 -0500</pubDate>
+      <guid>https://Peilong.github.io/post/ai-series-7-advising/</guid>
+      <description>&lt;p&gt;&lt;em&gt;Part 7 of 9 in the series &lt;a href=&#34;https://Peilong.github.io/tags/ai-at-a-small-college/&#34;&gt;AI at a Small College&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;At a liberal arts college, most advising is done by faculty. Each of us might have 15 to 40 advisees, meet each of them two to four times a year, and have little time to re-read the catalog before each meeting. AI looks like the perfect assistant. The research says it can be, but only if it &lt;strong&gt;looks things up instead of remembering them&lt;/strong&gt;.&lt;/p&gt;
+&lt;h2 id=&#34;what-the-research-says&#34;&gt;What the research says&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;AI invents requirements when it works from memory.&lt;/strong&gt; One 2026 research system found that a plain AI model &amp;ldquo;frequently proposes ineligible or nonexistent courses&amp;rdquo;. When the same system made the AI work from the actual catalog and checked its suggestions with rules, its answers&amp;rsquo; similarity to expert advisors&amp;rsquo; rose from 0.68 to 0.93.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Advisors often disagree with AI advice.&lt;/strong&gt; In a Berkeley study, advisors rated GPT-4&amp;rsquo;s explanations highly (4.0 out of 5) but &lt;strong&gt;agreed with its recommended majors only 33% of the time&lt;/strong&gt;. Other studies found AI tools steering women toward social sciences and men toward engineering.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Risk scores can be biased.&lt;/strong&gt; Common student-success prediction models falsely predicted failure for 19% of Black and 21% of Hispanic students, compared with 12% of White and 6% of Asian students. Standard fixes did not remove the gap.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Simple, transparent nudges worked.&lt;/strong&gt; The strongest causal evidence comes from Georgia State, where a scripted, non-generative chatbot sent course-specific reminders. Students who received them were 4 percentage points more likely to earn an A or B, with consistent effects across demographic groups.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The practical rule follows: &lt;strong&gt;requirements come from the catalog and the degree audit, not from the AI.&lt;/strong&gt; The AI helps you find, organize and write. You and the official records decide.&lt;/p&gt;
+&lt;h2 id=&#34;the-privacy-line&#34;&gt;The privacy line&lt;/h2&gt;
+&lt;p&gt;As an advisor, you may see your advisees&amp;rsquo; records. Putting those records into an AI tool is a separate question (&lt;a href=&#34;https://Peilong.github.io/post/ai-series-2-before-you-paste/&#34;&gt;Part 2&lt;/a&gt;):&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Use only tools your college has approved for student records.&lt;/strong&gt; If none is approved, use AI only with the public catalog and with your own notes after removing anything identifying.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Share the minimum.&lt;/strong&gt; For planning, the AI needs course codes, grades, terms and credits. It never needs a name, ID number, email address or personal circumstances.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Never upload a whole transcript or degree-audit PDF.&lt;/strong&gt; These carry names and IDs on every page.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;step-1-build-a-catalog-assistant-30-minutes-once-a-year&#34;&gt;Step 1: Build a catalog assistant (30 minutes, once a year)&lt;/h2&gt;
+&lt;p&gt;The catalog is public, so any licensed tool is fine for this step.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Create a notebook or project (for example in NotebookLM, Gemini, ChatGPT Edu, Claude or Copilot).&lt;/li&gt;
+&lt;li&gt;Upload &lt;strong&gt;this year&amp;rsquo;s catalog&lt;/strong&gt; and the catalog years your current advisees follow. Name each file clearly (&amp;ldquo;Catalog 2025-26&amp;rdquo;) and don&amp;rsquo;t replace old years, since students follow the catalog of their entry year.&lt;/li&gt;
+&lt;li&gt;Add your department&amp;rsquo;s advising sheet and your campus&amp;rsquo;s list of student resources.&lt;/li&gt;
+&lt;li&gt;Paste in these instructions:&lt;/li&gt;
+&lt;/ol&gt;
+&lt;pre&gt;&lt;code class=&#34;language-text&#34;&gt;Answer advising questions using ONLY the uploaded catalogs and documents. For every answer:
+- name the catalog year and quote the exact passage, with page or section;
+- if the answer differs by catalog year, say so;
+- if the documents don&#39;t answer it, reply &amp;quot;Not in the catalog - check with the Registrar.&amp;quot;
+Never guess course numbers, prerequisites, deadlines or policies. Never recommend a major
+or predict a student&#39;s success.
+&lt;/code&gt;&lt;/pre&gt;
+&lt;ol start=&#34;5&#34;&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Test it with ten questions you already know the answers to&lt;/strong&gt;, for example:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&amp;ldquo;Can a course count for both the major and a general-education requirement?&amp;rdquo;&lt;/li&gt;
+&lt;li&gt;&amp;ldquo;What is the prerequisite for [a course in your department]?&amp;rdquo;&lt;/li&gt;
+&lt;li&gt;&amp;ldquo;What&amp;rsquo;s the deadline to withdraw?&amp;rdquo;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Check every quoted passage. If it ever invents a course or a deadline, don&amp;rsquo;t use it for that kind of question.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&#34;step-2-prepare-for-a-meeting&#34;&gt;Step 2: Prepare for a meeting&lt;/h2&gt;
+&lt;p&gt;The degree audit (in Degree Works or your campus&amp;rsquo;s system) is the source of truth for what a student has completed and what remains. Use AI to turn that into a better conversation, not to recompute it.&lt;/p&gt;
+&lt;p&gt;In a tool approved for student records, paste only course codes, grades and terms, plus the program and planned graduation term. No name, ID or personal details.&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&#34;language-text&#34;&gt;Here is a student&#39;s completed coursework (course code, grade, term), their program and
+planned graduation term. Using ONLY the catalog in this project, prepare a meeting brief
+of no more than 250 words:
+1. a one-paragraph progress snapshot;
+2. requirements that appear to remain, by category, each with the catalog passage;
+3. scheduling risks (courses offered only in certain terms or alternate years, heavy terms);
+4. four or five open, strengths-based questions I could ask;
+5. up to three relevant campus resources from my documents.
+Mark anything you are unsure about [CHECK AUDIT]. Do not speculate about the student.
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Before the meeting, check every remaining requirement against the official audit.&lt;/p&gt;
+&lt;h2 id=&#34;step-3-write-the-follow-up-faster&#34;&gt;Step 3: Write the follow-up faster&lt;/h2&gt;
+&lt;p&gt;After the meeting, type a few bullet points and ask for two drafts:&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&#34;language-text&#34;&gt;From my meeting notes below, draft:
+(a) a friendly follow-up email to {{STUDENT}} listing what we agreed and next steps, with
+    dates only if they appear in the catalog documents;
+(b) a neutral 3-5 sentence advising note for the record: facts and agreed actions only,
+    no diagnoses, no speculation, no sensitive personal details.
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Fill in the student&amp;rsquo;s name yourself after you copy the email out. Keep the record note factual: students can request to see their records.&lt;/p&gt;
+&lt;h2 id=&#34;step-4-use-simple-flags-not-risk-scores&#34;&gt;Step 4: Use simple flags, not risk scores&lt;/h2&gt;
+&lt;p&gt;If you want an early-warning habit, use rules you can explain to the student, such as:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;credits well behind pace for the planned graduation date;&lt;/li&gt;
+&lt;li&gt;a failed or withdrawn course that blocks several later courses in the major;&lt;/li&gt;
+&lt;li&gt;more than one withdrawal in a term.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;You can check these yourself from the audit in a minute. Avoid tools that turn a student into a single &amp;ldquo;risk score&amp;rdquo;, for the reasons above.&lt;/p&gt;
+&lt;h2 id=&#34;what-ai-must-never-do-in-advising&#34;&gt;What AI must never do in advising&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Make or record final decisions: plan approvals, declarations, petitions or overloads.&lt;/li&gt;
+&lt;li&gt;Simulate or replace a sensitive conversation.&lt;/li&gt;
+&lt;li&gt;Score or rank a student&amp;rsquo;s likelihood of success.&lt;/li&gt;
+&lt;li&gt;Write speculation into the advising record.&lt;/li&gt;
+&lt;li&gt;Listen to a meeting without everyone&amp;rsquo;s consent.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Handle a crisis.&lt;/strong&gt; If a student mentions distress or safety concerns, follow your campus protocol: counseling services, and the 988 Suicide &amp;amp; Crisis Lifeline.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Virginia Tech&amp;rsquo;s advising office sums this up as &amp;ldquo;Human-in, Human-out&amp;rdquo;: a person decides what goes in, and a person reviews and owns what comes out. The national advising association, NACADA, had not issued a formal position on AI as of this writing. Virginia Tech&amp;rsquo;s guidance is a good model to adapt.&lt;/p&gt;
+&lt;h2 id=&#34;career-and-graduate-school-exploration&#34;&gt;Career and graduate-school exploration&lt;/h2&gt;
+&lt;p&gt;This is a good use of AI because it works with public information. Upload pages from graduate programs, summer research programs (such as REUs) and fellowship listings to a notebook, and ask for &lt;strong&gt;questions to explore&lt;/strong&gt; and &lt;strong&gt;options with their sources&lt;/strong&gt;, not a recommendation. The evidence on AI steering students by gender is a good reason to keep the AI out of the &amp;ldquo;what should you major in&amp;rdquo; decision.&lt;/p&gt;
+&lt;h2 id=&#34;try-it-this-week&#34;&gt;Try it this week&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Build the catalog assistant&lt;/strong&gt; (Step 1) and test it with ten questions you can answer yourself.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Before your next advising meeting,&lt;/strong&gt; try the meeting brief with course codes only, then check it against the official audit.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Note the minutes saved,&lt;/strong&gt; and anything it got wrong.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Next time: for department chairs, building course offerings, teaching loads and schedules, a job where AI chatbots perform poorly and other tools do much better.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Advising colleagues: I&amp;rsquo;d like to hear what works for you. Write to me at lip AT etown DOT edu.&lt;/em&gt;&lt;/p&gt;
+&lt;h2 id=&#34;sources&#34;&gt;Sources&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://arxiv.org/html/2602.17999v1&#34;&gt;Aurora: grounded LLM academic advising&lt;/a&gt; (2026)&lt;/li&gt;
+&lt;li&gt;Lekan &amp;amp; Pardos, &lt;a href=&#34;https://learning-analytics.info/index.php/JLA/article/view/8593&#34;&gt;AI major recommendations and advisor agreement&lt;/a&gt;, &lt;em&gt;Journal of Learning Analytics&lt;/em&gt; (2025)&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://arxiv.org/html/2509.04498v1&#34;&gt;Gender bias in LLM major recommendations&lt;/a&gt; (2025)&lt;/li&gt;
+&lt;li&gt;Gándara et al., &lt;a href=&#34;https://www.aera.net/Newsroom/Inside-the-Black-Box-Detecting-and-Mitigating-Algorithmic-Bias-Across-Racialized-Groups-in-College-Student-Success-Prediction&#34;&gt;Algorithmic bias in college student-success prediction&lt;/a&gt;, &lt;em&gt;AERA Open&lt;/em&gt; (2024)&lt;/li&gt;
+&lt;li&gt;Meyer, Page et al., &lt;a href=&#34;https://edworkingpapers.com/sites/default/files/ai24-564_v2.pdf&#34;&gt;Course-specific chatbot nudges at Georgia State&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Virginia Tech, &lt;a href=&#34;https://advising.vt.edu/advising-resources/responsible-use-of-ai-in-advising.html&#34;&gt;Responsible use of AI in advising&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+    </item>
     
     <item>
       <title>A Tutor for Every Student, Without Giving Away Answers or Privacy</title>
