@@ -5,12 +5,122 @@
     <link>https://Peilong.github.io/post/</link>
       <atom:link href="https://Peilong.github.io/post/index.xml" rel="self" type="application/rss+xml" />
     <description>Writing</description>
-    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>© 2026 Peilong Li</copyright><lastBuildDate>Sat, 05 Dec 2026 07:00:00 -0500</lastBuildDate>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>© 2026 Peilong Li</copyright><lastBuildDate>Mon, 07 Dec 2026 07:00:00 -0500</lastBuildDate>
     <image>
       <url>https://Peilong.github.io/img/icon-192.png</url>
       <title>Writing</title>
       <link>https://Peilong.github.io/post/</link>
     </image>
+    
+    <item>
+      <title>For Chairs: Course Offerings, Teaching Loads and Schedules</title>
+      <link>https://Peilong.github.io/post/ai-series-8-for-chairs-schedules-and-loads/</link>
+      <pubDate>Mon, 07 Dec 2026 07:00:00 -0500</pubDate>
+      <guid>https://Peilong.github.io/post/ai-series-8-for-chairs-schedules-and-loads/</guid>
+      <description>&lt;p&gt;&lt;em&gt;Part 8 of 9 in the series &lt;a href=&#34;https://Peilong.github.io/tags/ai-at-a-small-college/&#34;&gt;AI at a Small College&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Every year, a department chair solves a puzzle. Which courses run, and how many sections? Who teaches what, given everyone&amp;rsquo;s load, sabbaticals and course releases, the elective rotation, the general-education commitments, preferences and an adjunct budget? And when does each section meet without colliding with the courses majors take together? Most chairs solve it in a spreadsheet over several evenings, and then solve it again when someone&amp;rsquo;s leave changes.&lt;/p&gt;
+&lt;p&gt;National data suggest the result is often far from ideal. In a 2024 benchmark report covering 1.3 million students, scheduling-software company Ad Astra found:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Underused courses:&lt;/strong&gt; 45% of courses were underused.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Demand balance:&lt;/strong&gt; only a third were balanced with student demand.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Crowded time slots:&lt;/strong&gt; 83% of sections crowded into prime-time hours.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Blocked paths:&lt;/strong&gt; 71% of programs&amp;rsquo; &amp;ldquo;paths to completion&amp;rdquo; were blocked by gaps in the schedule.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Those numbers come from a vendor, but they match what many registrars report.&lt;/p&gt;
+&lt;h2 id=&#34;why-a-chatbot-is-the-wrong-tool-for-this&#34;&gt;Why a chatbot is the wrong tool for this&lt;/h2&gt;
+&lt;p&gt;It is tempting to paste everything into a chatbot and ask for a schedule. The research is clear that this does not work well:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Feasibility drops with size.&lt;/strong&gt; Tested as stand-alone schedulers, even the best AI models produced a valid timetable only about 80% of the time on &lt;em&gt;small&lt;/em&gt; problems, and did worse as problems grew.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Feedback doesn&amp;rsquo;t fix it.&lt;/strong&gt; Asking them to fix their own mistakes was described as &amp;ldquo;unstable and unreliable&amp;rdquo;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Weights shift with wording.&lt;/strong&gt; When AI models are asked how much each preference should matter, their answers change depending on the order the options are listed in.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;A different kind of software, &lt;strong&gt;optimization solvers&lt;/strong&gt;, does this job well. These are the tools airlines and factories use for scheduling. You describe the rules (&amp;ldquo;every section needs a qualified instructor&amp;rdquo;, &amp;ldquo;no one exceeds their load&amp;rdquo;, &amp;ldquo;this course runs every other fall&amp;rdquo;). The solver then searches for the best arrangement, and can tell you when no arrangement satisfies every rule. In a prototype tested on made-up data for this series, an open-source solver assigned instructors for a college-sized problem, &lt;strong&gt;456 sections and 108 instructors&lt;/strong&gt;, with a mathematically proven best balance of teaching loads in &lt;strong&gt;under five seconds&lt;/strong&gt; on a laptop.&lt;/p&gt;
+&lt;p&gt;So the division of labor is clear:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;The solver decides&lt;/strong&gt; the assignments.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;AI helps with the words around it:&lt;/strong&gt; turning your policy memo into a checklist of rules, answering &amp;ldquo;what if?&amp;rdquo; questions by re-running the solver, and explaining the result in plain language.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;step-1-forecast-demand-simply&#34;&gt;Step 1: Forecast demand simply&lt;/h2&gt;
+&lt;p&gt;You don&amp;rsquo;t need anything fancy. With 8 to 10 years of enrollment history, a simple approach works well.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Get census-date enrollments&lt;/strong&gt; per course per term from the registrar or institutional research.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Average the last three years of the same season&lt;/strong&gt; (fall with fall, spring with spring). In a test on made-up data, this simple average predicted almost as well as a statistical model.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Treat full sections as &amp;ldquo;at least this many&amp;rdquo;.&lt;/strong&gt; A capped section hides how many students actually wanted in.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;For upper-level major courses, count the pipeline.&lt;/strong&gt; Ask the registrar how many students&amp;rsquo; degree audits still list each course, by class year. This shows rising demand two years before averages do. Ask for counts only, not names.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Plan for the high end.&lt;/strong&gt; If a course&amp;rsquo;s enrollment swings, plan for a number you would exceed only about one year in five.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&#34;step-2-write-the-rules-down&#34;&gt;Step 2: Write the rules down&lt;/h2&gt;
+&lt;p&gt;Write the memo you would send your dean: loads, leaves, releases, rotations, who can teach what, general-education commitments and preferences. Then use AI to turn it into a checklist you can verify:&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&#34;language-text&#34;&gt;Here is my department&#39;s staffing memo for next year (instructors are identified by codes
+like F01, not names). Turn it into a numbered checklist of rules. For each rule give:
+the rule in one plain sentence; whether it is a MUST or a PREFERENCE; and the exact quote
+from my memo it comes from. List anything you could not turn into a clear rule under
+&amp;quot;NEEDS DECISION&amp;quot;. Do not add rules that are not in my memo.
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Check every rule against its quote. Use codes, not names, unless your tool is approved for personnel information.&lt;/p&gt;
+&lt;h2 id=&#34;step-3-gather-five-simple-spreadsheets&#34;&gt;Step 3: Gather five simple spreadsheets&lt;/h2&gt;
+&lt;p&gt;Any solver, whether a colleague&amp;rsquo;s script or a registrar&amp;rsquo;s software, needs the same five lists. Building them is most of the work, and useful on its own:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Instructors:&lt;/strong&gt; code, rank, target load per term, leaves and releases.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Who can teach what:&lt;/strong&gt; instructor code and course pairs.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Sections needed:&lt;/strong&gt; course, term and number of sections (from Step 1).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Time blocks:&lt;/strong&gt; the meeting patterns your college uses.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Preferences:&lt;/strong&gt; instructor code, course or time, and how strongly.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Keep the code-to-name key separately, and never include salaries.&lt;/p&gt;
+&lt;h2 id=&#34;step-4-get-a-first-draft-from-a-solver&#34;&gt;Step 4: Get a first draft from a solver&lt;/h2&gt;
+&lt;p&gt;Options, from least to most effort:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Ask a quantitative colleague or institutional research.&lt;/strong&gt; Free, open-source solvers handle department and college-sized problems easily. I have a prototype, tested on made-up data, that reads the five spreadsheets above and produces a balanced assignment plus a load summary. I&amp;rsquo;m happy to share it.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;For registrars:&lt;/strong&gt; UniTime, an open-source course-timetabling system, can be piloted on test data.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Commercial scheduling platforms&lt;/strong&gt; offer similar optimization, with support.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Ask for two things with every draft:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;A list of sections no qualified instructor is free to teach.&lt;/strong&gt; This turns a hidden problem into a clear hire-or-cancel decision.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A minimal-change option for &amp;ldquo;what if&amp;rdquo; questions.&lt;/strong&gt; In the prototype, re-solving from scratch after one change moved 9 sections. Re-solving while keeping as much of the plan as possible moved only the 3 that had to change. Faculty trust a plan that doesn&amp;rsquo;t reshuffle with every adjustment.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;step-5-check-fairness-then-sign-off&#34;&gt;Step 5: Check fairness, then sign off&lt;/h2&gt;
+&lt;p&gt;Before anything goes out, look at two things by rank (tenure-track, non-tenure-track, adjunct):&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;how far each person&amp;rsquo;s load is from their target;&lt;/li&gt;
+&lt;li&gt;how many of their preferences were met.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Optimization can quietly shift introductory and general-education sections toward non-tenure-track or adjunct faculty unless a rule you approved says so. Then follow a sign-off order everyone can see:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;You draft the rules, and the solver drafts the plan.&lt;/li&gt;
+&lt;li&gt;You review loads and any sections with no qualified instructor.&lt;/li&gt;
+&lt;li&gt;Faculty get a review window to correct preferences.&lt;/li&gt;
+&lt;li&gt;You and the dean approve.&lt;/li&gt;
+&lt;li&gt;The registrar enters it.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&#34;what-ai-should-never-do-here&#34;&gt;What AI should never do here&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Choose how much each preference matters.&lt;/strong&gt; That is a policy decision for you.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Claim a schedule works&lt;/strong&gt; without the solver confirming it.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Make final staffing decisions.&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;See personnel information&lt;/strong&gt; in a tool not approved for it. Leaves, preferences and costs are personnel data.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;try-it-this-week&#34;&gt;Try it this week&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Ask your registrar&lt;/strong&gt; for eight years of census enrollments for your department&amp;rsquo;s courses, plus counts of students whose audits still list each upper-level course.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Compute the same-season three-year averages&lt;/strong&gt; in a spreadsheet, and mark which sections were full.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Write your staffing memo&lt;/strong&gt; with instructor codes, and turn it into a rule checklist with the prompt above.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Build the five spreadsheets.&lt;/strong&gt; Even without a solver, you&amp;rsquo;ll see conflicts sooner.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Next time, the last part: committee work, accreditation, and how to measure whether any of this is saving time.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Chairs and registrars interested in the prototype can write to me at lip AT etown DOT edu.&lt;/em&gt;&lt;/p&gt;
+&lt;h2 id=&#34;sources&#34;&gt;Sources&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Ad Astra, &lt;a href=&#34;https://4523134.fs1.hubspotusercontent-na1.net/hubfs/4523134/2024%20Content%20Pieces/Ad-Astra-Benchmark-Report-02-2024.pdf&#34;&gt;2024 Benchmark Report&lt;/a&gt; (vendor report)&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.iajit.org/paper/5453/Assessing-the-Effectiveness-of-LLMs-as-Autonomous-Solvers-for-University-Course-Timetabling&#34;&gt;Assessing LLMs as autonomous solvers for university course timetabling&lt;/a&gt;, &lt;em&gt;IAJIT&lt;/em&gt; (2026)&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://arxiv.org/abs/2605.12421&#34;&gt;Formalize, Don&amp;rsquo;t Optimize&lt;/a&gt; (2026) and &lt;a href=&#34;https://arxiv.org/pdf/2610.23673&#34;&gt;order effects in LLM preference weights&lt;/a&gt; (2026)&lt;/li&gt;
+&lt;li&gt;OptiGuide, &lt;a href=&#34;https://ar5iv.labs.arxiv.org/html/2307.03875&#34;&gt;LLMs that answer what-if questions by re-running a solver&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Google OR-Tools, &lt;a href=&#34;https://developers.google.com/optimization/cp/cp_solver&#34;&gt;CP-SAT solver&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Apereo, &lt;a href=&#34;https://www.apereo.org/programs/software/unitime&#34;&gt;UniTime&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+    </item>
     
     <item>
       <title>AI for Faculty Advisors: Meeting Prep Without Risking Student Records</title>

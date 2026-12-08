@@ -1,0 +1,1292 @@
+<!DOCTYPE html>
+<html lang="en-us">
+
+<head>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="generator" content="Source Themes Academic 4.6.3">
+
+  
+
+  
+  
+  
+  
+  
+    
+    
+    
+  
+  
+
+  <meta name="author" content="Peilong Li">
+
+  
+  
+  
+    
+  
+  <meta name="description" content="Chatbots are poor at building schedules, but optimization software, a different kind of tool, does this job well. Here is how a chair can forecast demand, write down the department&#39;s rules, and get a balanced first draft of teaching assignments, with AI handling the paperwork around it.">
+
+  
+  <link rel="alternate" hreflang="en-us" href="https://Peilong.github.io/post/ai-series-8-for-chairs-schedules-and-loads/">
+
+  
+
+
+  
+  
+  
+  <meta name="theme-color" content="#2962ff">
+  
+
+  
+  
+  
+  
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.8.6/css/academicons.min.css" integrity="sha256-uFVgMKfistnJAfoCUQigIl+JfUaP47GrRKjf6CTPVmw=" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css" integrity="sha256-+N4/V/SbAFiW1MPBCXnfnP9QSN3+Keu+NlB+0ev/YKQ=" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.css" integrity="sha256-Vzbj7sDDS/woiFS3uNKo8eIuni59rjyNGtXfstRzStA=" crossorigin="anonymous">
+
+    
+    
+    
+      
+    
+    
+      
+      
+        
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.10/styles/github.min.css" crossorigin="anonymous" title="hl-light">
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.10/styles/dracula.min.css" crossorigin="anonymous" title="hl-dark" disabled>
+        
+      
+    
+
+    
+
+    
+
+  
+
+  
+  
+  
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat:400,700%7CRoboto:400,400italic,700%7CRoboto+Mono&display=swap">
+  
+
+  
+  
+  
+  
+  <link rel="stylesheet" href="/css/academic.css">
+
+  
+
+
+
+
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-VNGHD0MGZ7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+
+  function gtag() {
+      dataLayer.push(arguments);
+  }
+
+  function trackOutboundLink(url) {
+    gtag('event', 'click', {
+         'event_category': 'outbound',
+         'event_label': url,
+         'transport_type': 'beacon',
+         'event_callback': function () {
+           document.location = url;
+         }
+    });
+    console.debug("Outbound link clicked: " + url);
+  }
+
+  function onClickCallback(event) {
+    if ((event.target.tagName !== 'A') || (event.target.host === window.location.host)) {
+      return;
+    }
+    trackOutboundLink(event.target);  
+  }
+
+  gtag('js', new Date());
+  gtag('config', 'G-VNGHD0MGZ7', {});
+
+  
+  document.addEventListener('click', onClickCallback, false);
+</script>
+
+
+  
+
+
+  
+
+  <link rel="manifest" href="/index.webmanifest">
+  <link rel="icon" type="image/png" href="/img/icon-32.png">
+  <link rel="apple-touch-icon" type="image/png" href="/img/icon-192.png">
+
+  <link rel="canonical" href="https://Peilong.github.io/post/ai-series-8-for-chairs-schedules-and-loads/">
+
+  
+  
+  
+  
+    
+    
+  
+  
+  <meta property="twitter:card" content="summary">
+  
+  <meta property="twitter:site" content="@@LiPeilong">
+  <meta property="twitter:creator" content="@@LiPeilong">
+  
+  <meta property="og:site_name" content="Peilong Li">
+  <meta property="og:url" content="https://Peilong.github.io/post/ai-series-8-for-chairs-schedules-and-loads/">
+  <meta property="og:title" content="For Chairs: Course Offerings, Teaching Loads and Schedules | Peilong Li">
+  <meta property="og:description" content="Chatbots are poor at building schedules, but optimization software, a different kind of tool, does this job well. Here is how a chair can forecast demand, write down the department&#39;s rules, and get a balanced first draft of teaching assignments, with AI handling the paperwork around it."><meta property="og:image" content="https://Peilong.github.io/img/icon-192.png">
+  <meta property="twitter:image" content="https://Peilong.github.io/img/icon-192.png"><meta property="og:locale" content="en-us">
+  
+    
+      <meta property="article:published_time" content="2026-12-07T07:00:00-05:00">
+    
+    <meta property="article:modified_time" content="2026-12-07T07:00:00-05:00">
+  
+
+  
+
+
+    
+
+
+
+
+
+
+  
+
+
+
+
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://Peilong.github.io/post/ai-series-8-for-chairs-schedules-and-loads/"
+  },
+  "headline": "For Chairs: Course Offerings, Teaching Loads and Schedules",
+  
+  "datePublished": "2026-12-07T07:00:00-05:00",
+  "dateModified": "2026-12-07T07:00:00-05:00",
+  
+  "author": {
+    "@type": "Person",
+    "name": "Peilong Li"
+  },
+  
+  "publisher": {
+    "@type": "Organization",
+    "name": "Peilong Li",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://Peilong.github.io/img/icon-512.png"
+    }
+  },
+  "description": "Chatbots are poor at building schedules, but optimization software, a different kind of tool, does this job well. Here is how a chair can forecast demand, write down the department's rules, and get a balanced first draft of teaching assignments, with AI handling the paperwork around it."
+}
+</script>
+
+  
+
+  
+
+
+  
+
+
+  
+<style>
+   
+  #navbar-main { transition: background-color .2s ease, box-shadow .2s ease; }
+  body.dark #navbar-main,
+  body.dark #navbar-main .navbar-collapse { background-color: #21222c; }
+  body.dark #navbar-main { box-shadow: 0 1px 0 rgba(255,255,255,.08), 0 .125rem .5rem rgba(0,0,0,.35); }
+  body.dark #navbar-main .navbar-brand,
+  body.dark #navbar-main .navbar-brand:hover,
+  body.dark #navbar-main .navbar-brand:focus { color: #f8f8f2; }
+  body.dark #navbar-main .navbar-nav .nav-link,
+  body.dark #navbar-main .navbar-toggler { color: rgba(248,248,242,.78); }
+  body.dark #navbar-main .navbar-nav .nav-link:hover,
+  body.dark #navbar-main .navbar-nav .nav-link:focus,
+  body.dark #navbar-main .navbar-toggler:hover { color: #fff; }
+  body.dark #navbar-main .navbar-nav .nav-link.active { color: #82b1ff !important; }
+  body.dark #navbar-main .dropdown-menu,
+  body.dark #navbar-main .dropdown-item { background-color: #21222c !important; color: rgba(248,248,242,.85) !important; }
+  body.dark #navbar-main .dropdown-menu { border-color: rgba(255,255,255,.12); }
+  body.dark #navbar-main .dropdown-item:hover,
+  body.dark #navbar-main .dropdown-item:focus { background-color: #2c2e3b !important; color: #fff !important; }
+  body.dark #navbar-main .dropdown-item.active,
+  body.dark #navbar-main .i18n-active { color: #82b1ff !important; }
+
+  .newsletter-signup { margin: 2.5rem 0 1.5rem; padding: 1.25rem 1.5rem; border: 1px solid rgba(0,0,0,.12); border-radius: .5rem; background: rgba(0,0,0,.025); }
+  body.dark .newsletter-signup { border-color: rgba(255,255,255,.18); background: rgba(255,255,255,.04); }
+  .newsletter-signup .newsletter-title { margin: 0 0 .35rem; font-size: 1.2rem; }
+  .newsletter-signup .newsletter-blurb { font-size: .95rem; margin-bottom: .75rem; }
+  .newsletter-signup .btn-primary { color: #fff; }
+  .newsletter-signup .newsletter-note { font-size: .8rem; margin: .6rem 0 0; opacity: .8; }
+   
+  .visitor-map { margin: 0 auto 1.5rem; text-align: center; }
+  .visitor-map .visitor-map-title { margin: 0 0 .5rem; font-size: .75rem; letter-spacing: .02em; opacity: .75; }
+  .visitor-map .visitor-map-card { display: inline-block; position: relative; border-radius: .75rem; overflow: hidden;
+    background: #1c3352; box-shadow: 0 1px 3px rgba(28,51,82,.25); line-height: 0; }
+  .visitor-map #mapmyvisitors-widget { border: 0 !important; }
+   
+  .visitor-map .visitor-map-card::after { content: ""; position: absolute; left: 0; bottom: 0; width: 24px; height: 48px;
+    background: #1c3352; pointer-events: none; z-index: 2; }
+</style>
+
+
+  <title>For Chairs: Course Offerings, Teaching Loads and Schedules | Peilong Li</title>
+
+</head>
+
+<body id="top" data-spy="scroll" data-offset="70" data-target="#TableOfContents" >
+
+  <aside class="search-results" id="search">
+  <div class="container">
+    <section class="search-header">
+
+      <div class="row no-gutters justify-content-between mb-3">
+        <div class="col-6">
+          <h1>Search</h1>
+        </div>
+        <div class="col-6 col-search-close">
+          <a class="js-search" href="#"><i class="fas fa-times-circle text-muted" aria-hidden="true"></i></a>
+        </div>
+      </div>
+
+      <div id="search-box">
+        
+        <input name="q" id="search-query" placeholder="Search..." autocapitalize="off"
+        autocomplete="off" autocorrect="off" spellcheck="false" type="search">
+        
+      </div>
+
+    </section>
+    <section class="section-search-results">
+
+      <div id="search-hits">
+        
+      </div>
+
+    </section>
+  </div>
+</aside>
+
+
+  
+
+<nav class="navbar navbar-expand-lg navbar-light compensate-for-scrollbar" id="navbar-main">
+  <div class="container">
+
+    
+    <div class="d-none d-lg-inline-flex">
+      <a class="navbar-brand" href="/">Peilong Li</a>
+    </div>
+    
+
+    
+    <button type="button" class="navbar-toggler" data-toggle="collapse"
+            data-target="#navbar-content" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
+    <span><i class="fas fa-bars"></i></span>
+    </button>
+    
+
+    
+    <div class="navbar-brand-mobile-wrapper d-inline-flex d-lg-none">
+      <a class="navbar-brand" href="/">Peilong Li</a>
+    </div>
+    
+
+    
+    
+    <div class="navbar-collapse main-menu-item collapse justify-content-start" id="navbar-content">
+
+      
+      <ul class="navbar-nav d-md-inline-flex">
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+        
+        
+        
+        
+        
+          
+          
+          
+            
+          
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/#about"><span>Home</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+        
+        
+        
+        
+        
+          
+          
+          
+            
+          
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/#grants"><span>Grants</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+        
+        
+        
+        
+        
+          
+          
+          
+            
+          
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/#awards"><span>Honor & Awards</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+        
+        
+        
+        
+        
+          
+          
+          
+            
+          
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/#service"><span>Service</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+        
+        
+        
+        
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/courses/"><span>Courses</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+        
+        
+        
+        
+        
+          
+          
+          
+            
+          
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/#publications"><span>Publications</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+        
+        
+        
+        
+        
+          
+          
+          
+            
+          
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/#posts"><span>Writing</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+            
+          
+        
+
+        
+        
+        
+        
+        
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="https://bluejayadal.github.io/" target="_blank" rel="noopener"><span>Research Lab</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+        
+        
+        
+        
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/games/"><span>Games</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+        
+        
+        
+        
+        
+          
+          
+          
+            
+          
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/#contact"><span>Contact</span></a>
+        </li>
+
+        
+        
+
+      
+
+        
+      </ul>
+    </div>
+
+    <ul class="nav-icons navbar-nav flex-row ml-auto d-flex pl-md-2">
+      
+      <li class="nav-item">
+        <a class="nav-link js-search" href="#"><i class="fas fa-search" aria-hidden="true"></i></a>
+      </li>
+      
+
+      
+      <li class="nav-item">
+        <a class="nav-link js-dark-toggle" href="#"><i class="fas fa-moon" aria-hidden="true"></i></a>
+      </li>
+      
+
+      
+
+    </ul>
+
+  </div>
+</nav>
+
+
+  
+
+<article class="article">
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+  
+  
+  
+<div class="article-container pt-3">
+  <h1>For Chairs: Course Offerings, Teaching Loads and Schedules</h1>
+
+  
+  <p class="page-subtitle">Part 8 of 9 in AI at a Small College</p>
+  
+
+  
+    
+
+
+<div class="article-metadata">
+
+  
+  
+  
+  
+  <div>
+    
+
+
+
+  
+  <span><a href="/authors/admin/">Peilong Li</a></span>
+
+  </div>
+  
+  
+
+  
+  <span class="article-date">
+    
+    
+      
+    
+    Dec 7, 2026
+  </span>
+  
+
+  
+
+  
+  <span class="middot-divider"></span>
+  <span class="article-reading-time">
+    6 min read
+  </span>
+  
+
+  
+  
+  
+
+  
+  
+  <span class="middot-divider"></span>
+  <span class="article-categories">
+    <i class="fas fa-folder mr-1"></i><a href="/categories/ai-in-education/">AI in Education</a></span>
+  
+
+</div>
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+</div>
+
+
+
+  <div class="article-container">
+
+    <div class="article-style">
+      <p><em>Part 8 of 9 in the series <a href="/tags/ai-at-a-small-college/">AI at a Small College</a>.</em></p>
+<p>Every year, a department chair solves a puzzle. Which courses run, and how many sections? Who teaches what, given everyone&rsquo;s load, sabbaticals and course releases, the elective rotation, the general-education commitments, preferences and an adjunct budget? And when does each section meet without colliding with the courses majors take together? Most chairs solve it in a spreadsheet over several evenings, and then solve it again when someone&rsquo;s leave changes.</p>
+<p>National data suggest the result is often far from ideal. In a 2024 benchmark report covering 1.3 million students, scheduling-software company Ad Astra found:</p>
+<ul>
+<li><strong>Underused courses:</strong> 45% of courses were underused.</li>
+<li><strong>Demand balance:</strong> only a third were balanced with student demand.</li>
+<li><strong>Crowded time slots:</strong> 83% of sections crowded into prime-time hours.</li>
+<li><strong>Blocked paths:</strong> 71% of programs&rsquo; &ldquo;paths to completion&rdquo; were blocked by gaps in the schedule.</li>
+</ul>
+<p>Those numbers come from a vendor, but they match what many registrars report.</p>
+<h2 id="why-a-chatbot-is-the-wrong-tool-for-this">Why a chatbot is the wrong tool for this</h2>
+<p>It is tempting to paste everything into a chatbot and ask for a schedule. The research is clear that this does not work well:</p>
+<ul>
+<li><strong>Feasibility drops with size.</strong> Tested as stand-alone schedulers, even the best AI models produced a valid timetable only about 80% of the time on <em>small</em> problems, and did worse as problems grew.</li>
+<li><strong>Feedback doesn&rsquo;t fix it.</strong> Asking them to fix their own mistakes was described as &ldquo;unstable and unreliable&rdquo;.</li>
+<li><strong>Weights shift with wording.</strong> When AI models are asked how much each preference should matter, their answers change depending on the order the options are listed in.</li>
+</ul>
+<p>A different kind of software, <strong>optimization solvers</strong>, does this job well. These are the tools airlines and factories use for scheduling. You describe the rules (&ldquo;every section needs a qualified instructor&rdquo;, &ldquo;no one exceeds their load&rdquo;, &ldquo;this course runs every other fall&rdquo;). The solver then searches for the best arrangement, and can tell you when no arrangement satisfies every rule. In a prototype tested on made-up data for this series, an open-source solver assigned instructors for a college-sized problem, <strong>456 sections and 108 instructors</strong>, with a mathematically proven best balance of teaching loads in <strong>under five seconds</strong> on a laptop.</p>
+<p>So the division of labor is clear:</p>
+<ul>
+<li><strong>The solver decides</strong> the assignments.</li>
+<li><strong>AI helps with the words around it:</strong> turning your policy memo into a checklist of rules, answering &ldquo;what if?&rdquo; questions by re-running the solver, and explaining the result in plain language.</li>
+</ul>
+<h2 id="step-1-forecast-demand-simply">Step 1: Forecast demand simply</h2>
+<p>You don&rsquo;t need anything fancy. With 8 to 10 years of enrollment history, a simple approach works well.</p>
+<ol>
+<li><strong>Get census-date enrollments</strong> per course per term from the registrar or institutional research.</li>
+<li><strong>Average the last three years of the same season</strong> (fall with fall, spring with spring). In a test on made-up data, this simple average predicted almost as well as a statistical model.</li>
+<li><strong>Treat full sections as &ldquo;at least this many&rdquo;.</strong> A capped section hides how many students actually wanted in.</li>
+<li><strong>For upper-level major courses, count the pipeline.</strong> Ask the registrar how many students&rsquo; degree audits still list each course, by class year. This shows rising demand two years before averages do. Ask for counts only, not names.</li>
+<li><strong>Plan for the high end.</strong> If a course&rsquo;s enrollment swings, plan for a number you would exceed only about one year in five.</li>
+</ol>
+<h2 id="step-2-write-the-rules-down">Step 2: Write the rules down</h2>
+<p>Write the memo you would send your dean: loads, leaves, releases, rotations, who can teach what, general-education commitments and preferences. Then use AI to turn it into a checklist you can verify:</p>
+<pre><code class="language-text">Here is my department's staffing memo for next year (instructors are identified by codes
+like F01, not names). Turn it into a numbered checklist of rules. For each rule give:
+the rule in one plain sentence; whether it is a MUST or a PREFERENCE; and the exact quote
+from my memo it comes from. List anything you could not turn into a clear rule under
+&quot;NEEDS DECISION&quot;. Do not add rules that are not in my memo.
+</code></pre>
+<p>Check every rule against its quote. Use codes, not names, unless your tool is approved for personnel information.</p>
+<h2 id="step-3-gather-five-simple-spreadsheets">Step 3: Gather five simple spreadsheets</h2>
+<p>Any solver, whether a colleague&rsquo;s script or a registrar&rsquo;s software, needs the same five lists. Building them is most of the work, and useful on its own:</p>
+<ol>
+<li><strong>Instructors:</strong> code, rank, target load per term, leaves and releases.</li>
+<li><strong>Who can teach what:</strong> instructor code and course pairs.</li>
+<li><strong>Sections needed:</strong> course, term and number of sections (from Step 1).</li>
+<li><strong>Time blocks:</strong> the meeting patterns your college uses.</li>
+<li><strong>Preferences:</strong> instructor code, course or time, and how strongly.</li>
+</ol>
+<p>Keep the code-to-name key separately, and never include salaries.</p>
+<h2 id="step-4-get-a-first-draft-from-a-solver">Step 4: Get a first draft from a solver</h2>
+<p>Options, from least to most effort:</p>
+<ul>
+<li><strong>Ask a quantitative colleague or institutional research.</strong> Free, open-source solvers handle department and college-sized problems easily. I have a prototype, tested on made-up data, that reads the five spreadsheets above and produces a balanced assignment plus a load summary. I&rsquo;m happy to share it.</li>
+<li><strong>For registrars:</strong> UniTime, an open-source course-timetabling system, can be piloted on test data.</li>
+<li><strong>Commercial scheduling platforms</strong> offer similar optimization, with support.</li>
+</ul>
+<p>Ask for two things with every draft:</p>
+<ul>
+<li><strong>A list of sections no qualified instructor is free to teach.</strong> This turns a hidden problem into a clear hire-or-cancel decision.</li>
+<li><strong>A minimal-change option for &ldquo;what if&rdquo; questions.</strong> In the prototype, re-solving from scratch after one change moved 9 sections. Re-solving while keeping as much of the plan as possible moved only the 3 that had to change. Faculty trust a plan that doesn&rsquo;t reshuffle with every adjustment.</li>
+</ul>
+<h2 id="step-5-check-fairness-then-sign-off">Step 5: Check fairness, then sign off</h2>
+<p>Before anything goes out, look at two things by rank (tenure-track, non-tenure-track, adjunct):</p>
+<ul>
+<li>how far each person&rsquo;s load is from their target;</li>
+<li>how many of their preferences were met.</li>
+</ul>
+<p>Optimization can quietly shift introductory and general-education sections toward non-tenure-track or adjunct faculty unless a rule you approved says so. Then follow a sign-off order everyone can see:</p>
+<ol>
+<li>You draft the rules, and the solver drafts the plan.</li>
+<li>You review loads and any sections with no qualified instructor.</li>
+<li>Faculty get a review window to correct preferences.</li>
+<li>You and the dean approve.</li>
+<li>The registrar enters it.</li>
+</ol>
+<h2 id="what-ai-should-never-do-here">What AI should never do here</h2>
+<ul>
+<li><strong>Choose how much each preference matters.</strong> That is a policy decision for you.</li>
+<li><strong>Claim a schedule works</strong> without the solver confirming it.</li>
+<li><strong>Make final staffing decisions.</strong></li>
+<li><strong>See personnel information</strong> in a tool not approved for it. Leaves, preferences and costs are personnel data.</li>
+</ul>
+<h2 id="try-it-this-week">Try it this week</h2>
+<ol>
+<li><strong>Ask your registrar</strong> for eight years of census enrollments for your department&rsquo;s courses, plus counts of students whose audits still list each upper-level course.</li>
+<li><strong>Compute the same-season three-year averages</strong> in a spreadsheet, and mark which sections were full.</li>
+<li><strong>Write your staffing memo</strong> with instructor codes, and turn it into a rule checklist with the prompt above.</li>
+<li><strong>Build the five spreadsheets.</strong> Even without a solver, you&rsquo;ll see conflicts sooner.</li>
+</ol>
+<p>Next time, the last part: committee work, accreditation, and how to measure whether any of this is saving time.</p>
+<p><em>Chairs and registrars interested in the prototype can write to me at lip AT etown DOT edu.</em></p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li>Ad Astra, <a href="https://4523134.fs1.hubspotusercontent-na1.net/hubfs/4523134/2024%20Content%20Pieces/Ad-Astra-Benchmark-Report-02-2024.pdf">2024 Benchmark Report</a> (vendor report)</li>
+<li><a href="https://www.iajit.org/paper/5453/Assessing-the-Effectiveness-of-LLMs-as-Autonomous-Solvers-for-University-Course-Timetabling">Assessing LLMs as autonomous solvers for university course timetabling</a>, <em>IAJIT</em> (2026)</li>
+<li><a href="https://arxiv.org/abs/2605.12421">Formalize, Don&rsquo;t Optimize</a> (2026) and <a href="https://arxiv.org/pdf/2610.23673">order effects in LLM preference weights</a> (2026)</li>
+<li>OptiGuide, <a href="https://ar5iv.labs.arxiv.org/html/2307.03875">LLMs that answer what-if questions by re-running a solver</a></li>
+<li>Google OR-Tools, <a href="https://developers.google.com/optimization/cp/cp_solver">CP-SAT solver</a></li>
+<li>Apereo, <a href="https://www.apereo.org/programs/software/unitime">UniTime</a></li>
+</ul>
+
+    </div>
+
+    
+
+
+
+<div class="newsletter-signup">
+  <h3 class="newsletter-title">Get new posts by email</h3>
+  <p class="newsletter-blurb">An occasional email when I publish something new about teaching, research and AI. No spam; unsubscribe anytime.</p>
+  <form action="https://buttondown.com/api/emails/embed-subscribe/dr.li" method="post" target="popupwindow"
+        onsubmit="window.open('https://buttondown.com/dr.li', 'popupwindow')">
+    <input type="hidden" name="embed" value="1">
+    <div class="input-group">
+      <label for="bd-email-post" class="sr-only">Email address</label>
+      <input type="email" name="email" id="bd-email-post" class="form-control" placeholder="Your email address" required>
+      <div class="input-group-append">
+        <button type="submit" class="btn btn-primary">Subscribe</button>
+      </div>
+    </div>
+  </form>
+  <p class="newsletter-note">Powered by <a href="https://buttondown.com/dr.li" target="_blank" rel="noopener">Buttondown</a>. You can also follow by <a href="/post/index.xml">RSS</a>.</p>
+</div>
+
+
+
+    
+
+
+
+<div class="article-tags">
+  
+  <a class="badge badge-light" href="/tags/ai-at-a-small-college/">AI at a Small College</a>
+  
+  <a class="badge badge-light" href="/tags/ai-in-education/">AI in Education</a>
+  
+  <a class="badge badge-light" href="/tags/academic-administration/">Academic Administration</a>
+  
+</div>
+
+
+
+<div class="share-box" aria-hidden="true">
+  <ul class="share">
+    
+      
+      
+      
+        
+      
+      
+      
+      <li>
+        <a href="https://twitter.com/intent/tweet?url=https://Peilong.github.io/post/ai-series-8-for-chairs-schedules-and-loads/&amp;text=For%20Chairs:%20Course%20Offerings,%20Teaching%20Loads%20and%20Schedules" target="_blank" rel="noopener" class="share-btn-twitter">
+          <i class="fab fa-twitter"></i>
+        </a>
+      </li>
+    
+      
+      
+      
+        
+      
+      
+      
+      <li>
+        <a href="https://www.facebook.com/sharer.php?u=https://Peilong.github.io/post/ai-series-8-for-chairs-schedules-and-loads/&amp;t=For%20Chairs:%20Course%20Offerings,%20Teaching%20Loads%20and%20Schedules" target="_blank" rel="noopener" class="share-btn-facebook">
+          <i class="fab fa-facebook"></i>
+        </a>
+      </li>
+    
+      
+      
+      
+        
+      
+      
+      
+      <li>
+        <a href="mailto:?subject=For%20Chairs:%20Course%20Offerings,%20Teaching%20Loads%20and%20Schedules&amp;body=https://Peilong.github.io/post/ai-series-8-for-chairs-schedules-and-loads/" target="_blank" rel="noopener" class="share-btn-email">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </li>
+    
+      
+      
+      
+        
+      
+      
+      
+      <li>
+        <a href="https://www.linkedin.com/shareArticle?url=https://Peilong.github.io/post/ai-series-8-for-chairs-schedules-and-loads/&amp;title=For%20Chairs:%20Course%20Offerings,%20Teaching%20Loads%20and%20Schedules" target="_blank" rel="noopener" class="share-btn-linkedin">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+      </li>
+    
+      
+      
+      
+        
+      
+      
+      
+      <li>
+        <a href="https://web.whatsapp.com/send?text=For%20Chairs:%20Course%20Offerings,%20Teaching%20Loads%20and%20Schedules%20https://Peilong.github.io/post/ai-series-8-for-chairs-schedules-and-loads/" target="_blank" rel="noopener" class="share-btn-whatsapp">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+      </li>
+    
+      
+      
+      
+        
+      
+      
+      
+      <li>
+        <a href="https://service.weibo.com/share/share.php?url=https://Peilong.github.io/post/ai-series-8-for-chairs-schedules-and-loads/&amp;title=For%20Chairs:%20Course%20Offerings,%20Teaching%20Loads%20and%20Schedules" target="_blank" rel="noopener" class="share-btn-weibo">
+          <i class="fab fa-weibo"></i>
+        </a>
+      </li>
+    
+  </ul>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+    
+  
+  
+
+
+
+
+
+
+  
+  
+  
+    
+  
+  
+  <div class="media author-card content-widget-hr">
+    
+      
+      <img class="portrait mr-3" src="/authors/admin/avatar_hufe1ba004fc55819fb0b1d7b69cf32efd_94451_250x250_fill_q90_lanczos_center.jpg" alt="Avatar">
+    
+
+    <div class="media-body">
+      <h5 class="card-title"><a href="https://Peilong.github.io/">Peilong Li</a></h5>
+      <h6 class="card-subtitle">Associate Professor</h6>
+      <p class="card-text">Dr. Peilong Li is an Associate Professor of Computer Science at Elizabethtown College.</p>
+      <ul class="network-icon" aria-hidden="true">
+  
+    
+    
+    
+      
+    
+    
+    
+    
+    
+      
+    
+    <li>
+      <a href="/#contact" >
+        <i class="fas fa-envelope"></i>
+      </a>
+    </li>
+  
+    
+    
+    
+      
+    
+    
+    
+    
+    
+      
+    
+    <li>
+      <a href="https://twitter.com/LiPeilong" target="_blank" rel="noopener">
+        <i class="fab fa-twitter"></i>
+      </a>
+    </li>
+  
+    
+    
+    
+    
+    
+    
+    
+      
+    
+    <li>
+      <a href="https://scholar.google.com/citations?user=wFIBx94AAAAJ&amp;hl=en" target="_blank" rel="noopener">
+        <i class="ai ai-google-scholar"></i>
+      </a>
+    </li>
+  
+    
+    
+    
+      
+    
+    
+    
+    
+    
+      
+    
+    <li>
+      <a href="https://github.com/Peilong" target="_blank" rel="noopener">
+        <i class="fab fa-github"></i>
+      </a>
+    </li>
+  
+    
+    
+    
+    
+    
+    
+    
+      
+    
+    <li>
+      <a href="/files/cv.pdf" >
+        <i class="ai ai-cv"></i>
+      </a>
+    </li>
+  
+</ul>
+
+    </div>
+  </div>
+
+
+
+
+
+
+
+
+
+  
+  
+  <div class="article-widget content-widget-hr">
+    <h3>Related</h3>
+    <ul>
+      
+      <li><a href="/post/ai-series-7-advising/">AI for Faculty Advisors: Meeting Prep Without Risking Student Records</a></li>
+      
+      <li><a href="/post/ai-series-6-a-tutor-for-every-student/">A Tutor for Every Student, Without Giving Away Answers or Privacy</a></li>
+      
+      <li><a href="/post/ai-series-5-feedback-and-grading/">Feedback and Grading: Where AI Helps and Where It Slows You Down</a></li>
+      
+      <li><a href="/post/ai-series-4-course-materials/">Course Materials You Can Trust: Quizzes, Handouts, Slides and Accessibility</a></li>
+      
+      <li><a href="/post/ai-series-3-planning-a-course/">Planning a Course with AI: From Learning Goals to a First-Draft Syllabus</a></li>
+      
+    </ul>
+  </div>
+  
+
+
+
+  </div>
+</article>
+
+      
+
+    
+    
+
+    
+    
+    
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js" integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.imagesloaded/4.1.4/imagesloaded.pkgd.min.js" integrity="sha256-lqvxZrPLtfffUl2G/e7szqSvPBILGbwmsGE1MKlOi0Q=" crossorigin="anonymous"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.isotope/3.0.6/isotope.pkgd.min.js" integrity="sha256-CBrpuqrMhXwcLLUd5tvQ4euBHCdh7wGlDfNz8vbu/iI=" crossorigin="anonymous"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.js" integrity="sha256-yt2kYMy0w8AbtF89WXb2P1rfjcP/HTHLT7097U8Y5b8=" crossorigin="anonymous"></script>
+
+      
+
+      
+        
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.10/highlight.min.js" integrity="sha256-1zu+3BnLYV9LdiY85uXMzii3bdrkelyp37e0ZyTAQh0=" crossorigin="anonymous"></script>
+        
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.10/languages/r.min.js"></script>
+        
+      
+
+      
+      
+    
+
+    
+    
+
+    
+    
+    <script>const code_highlighting = true;</script>
+    
+
+    
+    
+    
+    
+    
+    
+    <script>
+      const search_config = {"indexURI":"/index.json","minLength":1,"threshold":0.3};
+      const i18n = {"no_results":"No results found","placeholder":"Search...","results":"results found"};
+      const content_type = {
+        'post': "Posts",
+        'project': "Projects",
+        'publication' : "Publications",
+        'talk' : "Talks"
+        };
+    </script>
+    
+
+    
+    
+
+    
+    
+    <script id="search-hit-fuse-template" type="text/x-template">
+      <div class="search-hit" id="summary-{{key}}">
+      <div class="search-hit-content">
+        <div class="search-hit-name">
+          <a href="{{relpermalink}}">{{title}}</a>
+          <div class="article-metadata search-hit-type">{{type}}</div>
+          <p class="search-hit-description">{{snippet}}</p>
+        </div>
+      </div>
+      </div>
+    </script>
+    
+
+    
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/fuse.js/3.2.1/fuse.min.js" integrity="sha256-VzgmKYmhsGNNN4Ph1kMW+BjoYJM2jV5i4IlFoeZA9XI=" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mark.js/8.11.1/jquery.mark.min.js" integrity="sha256-4HLtjeVgH0eIB3aZ9mLYF6E8oU5chNdjU6p6rrXpl9U=" crossorigin="anonymous"></script>
+    
+
+    
+    
+
+    
+    
+
+    
+    
+    
+    
+    
+    
+    
+    
+    
+      
+    
+    
+    
+    
+    <script src="/js/academic.min.3227ab49eed49815d1b4ba40154f74e7.js"></script>
+
+    
+
+
+
+
+
+
+  
+  
+  <div class="container">
+    <footer class="site-footer">
+  
+<div class="visitor-map" aria-label="Map of where visitors to this site come from">
+  <p class="visitor-map-title">Visitors from around the world</p>
+  <div class="visitor-map-card">
+    <script type="text/javascript" id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?cl=3d6d9e&w=260&t=m&d=plfo7kxgDuGVyltSxPSIaaKelcsH_Ii7IP52datxGys&co=1c3352&cmo=8cbde6&ct=ffffff&cmn=ffffff"></script>
+  </div>
+</div>
+
+
+
+  
+
+  <p class="powered-by">
+    © 2026 Peilong Li &middot; 
+
+    Powered by the
+    <a href="https://www.etown.edu" target="_blank" rel="noopener">BlueJay</a> spirit. 
+
+    
+    <span class="float-right" aria-hidden="true">
+      <a href="#" class="back-to-top">
+        <span class="button_icon">
+          <i class="fas fa-chevron-up fa-2x"></i>
+        </span>
+      </a>
+    </span>
+    
+  </p>
+</footer>
+
+  </div>
+  
+
+  
+<div id="modal" class="modal fade" role="dialog">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Cite</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+        <pre><code class="tex hljs"></code></pre>
+      </div>
+      <div class="modal-footer">
+        <a class="btn btn-outline-primary my-1 js-copy-cite" href="#" target="_blank">
+          <i class="fas fa-copy"></i> Copy
+        </a>
+        <a class="btn btn-outline-primary my-1 js-download-cite" href="#" target="_blank">
+          <i class="fas fa-download"></i> Download
+        </a>
+        <div id="modal-error"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
