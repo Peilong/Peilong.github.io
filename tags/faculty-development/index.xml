@@ -5,12 +5,131 @@
     <link>https://Peilong.github.io/tags/faculty-development/</link>
       <atom:link href="https://Peilong.github.io/tags/faculty-development/index.xml" rel="self" type="application/rss+xml" />
     <description>Faculty Development</description>
-    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>© 2026 Peilong Li</copyright><lastBuildDate>Mon, 23 Nov 2026 07:00:00 -0500</lastBuildDate>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>© 2026 Peilong Li</copyright><lastBuildDate>Wed, 09 Dec 2026 07:00:00 -0500</lastBuildDate>
     <image>
       <url>https://Peilong.github.io/img/icon-192.png</url>
       <title>Faculty Development</title>
       <link>https://Peilong.github.io/tags/faculty-development/</link>
     </image>
+    
+    <item>
+      <title>Committee Work, Accreditation, and Measuring the Time You Save</title>
+      <link>https://Peilong.github.io/post/ai-series-9-committee-work-and-measuring-time/</link>
+      <pubDate>Wed, 09 Dec 2026 07:00:00 -0500</pubDate>
+      <guid>https://Peilong.github.io/post/ai-series-9-committee-work-and-measuring-time/</guid>
+      <description>&lt;p&gt;&lt;em&gt;Part 9 of 9 in the series &lt;a href=&#34;https://Peilong.github.io/tags/ai-at-a-small-college/&#34;&gt;AI at a Small College&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;At a small college, much of our time goes to work outside class: committee minutes, accreditation self-studies, program reviews, office emails and grant proposals. This is where AI&amp;rsquo;s strengths (summarizing, organizing and drafting from material you supply) fit best, as long as a few rules are followed. This last post covers that work, then ends with the question this series has kept returning to: &lt;strong&gt;is it actually saving time?&lt;/strong&gt;&lt;/p&gt;
+&lt;h2 id=&#34;meeting-minutes-record-only-what-may-be-recorded&#34;&gt;Meeting minutes: record only what may be recorded&lt;/h2&gt;
+&lt;p&gt;Most video-meeting platforms (Zoom, Teams, Google Meet) can now produce transcripts and AI summaries. Colleges with their own servers can also transcribe on campus. Either way:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Announce the recording and note everyone&amp;rsquo;s consent in the minutes.&lt;/strong&gt; Some states require every participant&amp;rsquo;s consent.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Never record tenure, promotion, grievance, conduct, academic-integrity or executive-session deliberations.&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Draft from the transcript:&lt;/strong&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;pre&gt;&lt;code class=&#34;language-text&#34;&gt;You are the committee secretary. From this transcript, produce minutes with:
+Attendees; for each agenda item, a neutral 2-5 bullet summary (no verbatim quotes, and no
+attributing opinions to people unless it is a formal motion); Motions (mover, seconder,
+vote exactly as stated); Decisions; Action items (owner, due date); Deferred items.
+Mark anything uncertain [CHECK]. Add nothing that is not in the transcript.
+&lt;/code&gt;&lt;/pre&gt;
+&lt;ol start=&#34;4&#34;&gt;
+&lt;li&gt;&lt;strong&gt;The secretary edits; the committee approves.&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Delete the recording once the minutes are approved.&lt;/strong&gt; Write that into your committee&amp;rsquo;s procedures.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&#34;accreditation-allowed-but-you-own-the-accuracy&#34;&gt;Accreditation: allowed, but you own the accuracy&lt;/h2&gt;
+&lt;p&gt;Accreditors have caught up:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Middle States (MSCHE)&lt;/strong&gt; adopted a policy effective July 1, 2025 that allows AI to be used in preparing accreditation materials. It is explicit that institutions &amp;ldquo;are responsible for the accuracy and integrity of all materials&amp;rdquo;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;SACSCOC&lt;/strong&gt; has published &amp;ldquo;AI Good Practices&amp;rdquo;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;C-RAC,&lt;/strong&gt; the council of regional accreditors, issued a joint statement in October 2025.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;A good use: put the standards and your evidence inventory (documents, reports, minutes) into a private notebook or project that only the steering committee can open, in a college-approved tool. Then ask:&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&#34;language-text&#34;&gt;For Standard [number], criterion [number]: list every document in this collection that
+provides evidence, with file name and page. Then list the kinds of evidence a reviewer
+would expect that seem to be missing.
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;For program reviews, start from tables your institutional research office has already prepared. Ask the AI to list every number it used, then have a person check each one against the source table. Keep a simple log of where AI was used, with the section, the tool and who checked it. Accreditors increasingly ask.&lt;/p&gt;
+&lt;h2 id=&#34;office-work-shared-prompts-and-a-policy-helper&#34;&gt;Office work: shared prompts and a policy helper&lt;/h2&gt;
+&lt;p&gt;For registrar, business office, advising and admissions staff, two habits save the most time:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;A shared prompt library.&lt;/strong&gt; Most licensed tools let a team save and share prompts. Write one per recurring task, such as replying to a late-registration request, explaining a hold or summarizing a policy change. Paste the official policy text into the prompt itself, and put the allowed data class in its first line (&lt;a href=&#34;https://Peilong.github.io/post/ai-series-2-before-you-paste/&#34;&gt;Part 2&lt;/a&gt;). Staff paste in the question with the name and ID removed.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A policy helper.&lt;/strong&gt; Build an assistant that answers only from your office&amp;rsquo;s &lt;em&gt;public&lt;/em&gt; policy pages and help articles. Instruct it to quote the policy and section, and to give the office&amp;rsquo;s contact when the answer isn&amp;rsquo;t there. Review its thumbs-down answers monthly. Because it uses only public information, it&amp;rsquo;s the lowest-risk, highest-volume place to start.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Anything that looks up an individual student&amp;rsquo;s record (holds, aid status) needs integration with student systems and a formal contract. That is a procurement project, not a quick win.&lt;/p&gt;
+&lt;h2 id=&#34;grants-and-letters-ai-may-polish-not-originate&#34;&gt;Grants and letters: AI may polish, not originate&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;NIH&lt;/strong&gt; now says it will not consider applications &amp;ldquo;substantially developed by AI&amp;rdquo; to be the applicants&amp;rsquo; original ideas. If substantial AI use is detected after an award, NIH may refer the case to its Office of Research Integrity, disallow costs or terminate the award. Since September 2025, NIH also limits each principal investigator to six applications per calendar year. Other funders are moving in similar directions, so check each one. Safe uses:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;turn the funding announcement into a checklist of every required section, page limit and format, with a backward schedule from the due date;&lt;/li&gt;
+&lt;li&gt;find literature through databases, with every source opened and checked by you;&lt;/li&gt;
+&lt;li&gt;copyedit text you wrote, and note the date and tool;&lt;/li&gt;
+&lt;li&gt;check every citation&amp;rsquo;s DOI before you use it.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Never paste collaborators&amp;rsquo; unpublished ideas, reviewers&amp;rsquo; summary statements or proposals under review into a tool your college hasn&amp;rsquo;t approved.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Recommendation letters:&lt;/strong&gt; use AI for structure and polish only. Get the student&amp;rsquo;s written permission before including anything from their records, and in any tool not covered by a college contract, refer to the student by initials.&lt;/p&gt;
+&lt;h2 id=&#34;is-it-actually-saving-time-measure-minutes-not-impressions&#34;&gt;Is it actually saving time? Measure minutes, not impressions&lt;/h2&gt;
+&lt;p&gt;Every national figure on time saved is self-reported, and some careful studies found AI &lt;em&gt;slowing&lt;/em&gt; people down. The only number you can trust is your own. Here is a method any department or office can run in a semester:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Pick three to five repeatable tasks,&lt;/strong&gt; such as minutes for a one-hour meeting, a reply to a common student request, feedback on one assignment or correcting captions for a 50-minute lecture.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Baseline:&lt;/strong&gt; for two to three weeks, log each task done without AI.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Trial:&lt;/strong&gt; for four to six weeks, log the same tasks done with AI, including checking time.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Decide:&lt;/strong&gt; keep a routine only if it is faster and no less accurate. Mark the rest &amp;ldquo;do not scale&amp;rdquo; and move on.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;A shared spreadsheet is enough. For example:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Date&lt;/th&gt;
+&lt;th&gt;Task&lt;/th&gt;
+&lt;th&gt;With AI?&lt;/th&gt;
+&lt;th&gt;Minutes (incl. checking)&lt;/th&gt;
+&lt;th&gt;Errors found&lt;/th&gt;
+&lt;th&gt;Notes&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Nov 3&lt;/td&gt;
+&lt;td&gt;Committee minutes (60-min meeting)&lt;/td&gt;
+&lt;td&gt;No&lt;/td&gt;
+&lt;td&gt;55&lt;/td&gt;
+&lt;td&gt;—&lt;/td&gt;
+&lt;td&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Nov 17&lt;/td&gt;
+&lt;td&gt;Committee minutes (60-min meeting)&lt;/td&gt;
+&lt;td&gt;Yes&lt;/td&gt;
+&lt;td&gt;25&lt;/td&gt;
+&lt;td&gt;2 names wrong&lt;/td&gt;
+&lt;td&gt;Fixed in review&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h2 id=&#34;making-it-stick-at-a-small-college&#34;&gt;Making it stick at a small college&lt;/h2&gt;
+&lt;p&gt;National surveys show the gap is support, not interest. Only 6% of faculty fully agree that their institution provides enough AI training. A small college can close that gap cheaply:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Join, don&amp;rsquo;t build.&lt;/strong&gt; The Council of Independent Colleges&amp;rsquo; AI Ready network costs $2,500 per institution and includes year-long programming, guides and webinars.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;One required hour.&lt;/strong&gt; A 60-minute session on the data rules (Part 2), required before anyone gets access to licensed AI tools.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Short role tracks&lt;/strong&gt; for faculty, office staff and institutional research.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A monthly show-and-tell&lt;/strong&gt; where colleagues demonstrate one routine that worked, with their time-log numbers.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A few &amp;ldquo;AI fellows.&amp;quot;&lt;/strong&gt; Give three to five faculty or staff a course release or stipend for one semester to pilot a routine, measure it, and write a one-page case note for colleagues.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Include assignment redesign.&lt;/strong&gt; Tyton&amp;rsquo;s 2026 survey found that faculty who build AI into their assignments report lighter workloads than faculty who ban it, so training should cover course design, not just tools.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;the-series-in-one-sentence&#34;&gt;The series in one sentence&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Let AI draft; let your sources, rubrics, tests, solvers and judgment decide, and measure whether it helped.&lt;/strong&gt; Every part of this series applies that one rule to a different job. If you missed earlier parts, they&amp;rsquo;re all under &lt;a href=&#34;https://Peilong.github.io/tags/ai-at-a-small-college/&#34;&gt;AI at a Small College&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Thank you for reading. If you tried any of these routines, I&amp;rsquo;d like to hear what happened, especially the ones that didn&amp;rsquo;t save time.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Write to me at lip AT etown DOT edu.&lt;/em&gt;&lt;/p&gt;
+&lt;h2 id=&#34;sources&#34;&gt;Sources&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Middle States Commission on Higher Education, &lt;a href=&#34;https://www.msche.org/2025/07/02/new-use-of-artificial-intelligence-accreditation-policy-and-procedures/&#34;&gt;AI in accreditation policy&lt;/a&gt; (2025); &lt;a href=&#34;https://www.msche.org/2025/10/06/c-rac-releases-statement-on-the-use-of-artificial-intelligence-ai/&#34;&gt;C-RAC statement on AI&lt;/a&gt; (2025)&lt;/li&gt;
+&lt;li&gt;SACSCOC, &lt;a href=&#34;https://sacscoc.org/app/uploads/2025/06/AI-Good-Practices-Document.pdf&#34;&gt;AI Good Practices&lt;/a&gt; (2025)&lt;/li&gt;
+&lt;li&gt;NIH, &lt;a href=&#34;https://www.grants.nih.gov/grants/guide/notice-files/NOT-OD-25-132.html&#34;&gt;NOT-OD-25-132: AI in grant applications and the application limit&lt;/a&gt; (2025)&lt;/li&gt;
+&lt;li&gt;Digital Education Council, &lt;a href=&#34;https://www.digitaleducationcouncil.com/post/what-faculty-want-key-results-from-the-global-ai-faculty-survey-2025&#34;&gt;Global AI Faculty Survey 2025&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Council of Independent Colleges, &lt;a href=&#34;https://cic.edu/newsletter/becoming-ai-ready/&#34;&gt;Becoming AI Ready&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;D2L, &lt;a href=&#34;https://www.d2l.com/en-eu/blog/five-findings-from-the-2026-time-for-class-report-that-surprised-us/&#34;&gt;Five findings from the 2026 Time for Class report&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+    </item>
     
     <item>
       <title>Let AI Draft, You Decide: Where AI Actually Saves Faculty and Staff Time</title>
