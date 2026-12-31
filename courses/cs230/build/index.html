@@ -690,6 +690,8 @@
 <p>Each row is one time step: t = 0, 1, 2 and so on. The inputs at time t decide what the chip holds at time t + 1. In a RAM8, <code>out</code> always shows the register at <code>address</code>, so a new address shows at once, and a value you write shows from the next step. Addresses are in binary, so <code>101</code> is register 5. In the program counter, <code>reset</code> goes before <code>load</code>, and <code>load</code> goes before <code>inc</code>.</p>
 <h2 id="reading-and-writing-hack-code-assembly">Reading and writing Hack code (Assembly)</h2>
 <p><code>RAM[5]</code> and <code>R5</code> are the same register. Lines are numbered from 0, and a label such as <code>(LOOP)</code> gets no number of its own. When you type code, use capital letters, one instruction per line. Comments after <code>//</code> are fine. We check a program by running it, so any program that works counts, and a typing mistake never counts as a miss.</p>
+<h2 id="running-the-cpu-by-hand-full-computer">Running the CPU by hand (Full computer)</h2>
+<p>During a clock cycle, <code>writeM</code> is 1 if the instruction writes to memory, and <code>addressM</code> shows the number that is in <code>A</code> right now. New values reach <code>A</code>, <code>D</code> and <code>pc</code> only at the clock tick. If <code>reset</code> is 1, <code>pc</code> goes to 0 at the tick, and everything else happens as usual. In a table, each row shows the computer before that cycle&rsquo;s clock tick.</p>
 <h2 id="writing-expressions">Writing expressions</h2>
 <p>Use <code>a</code>, <code>b</code> and <code>c</code> with <code>AND</code>, <code>OR</code>, <code>NOT</code> and parentheses. Shorter forms work too: <code>ab' + c</code>, <code>a &amp; !b | c</code> and <code>Or(And(a, Not(b)), c)</code> all mean the same thing. A typing mistake never counts as a miss.</p>
 </div></details>
@@ -697,7 +699,7 @@
 
 <script src="/games/shared.39b92f4c7f67df4e692be0ac2190dd0eb521674cbbd7c9f2fe1e70b6455507f1.js" integrity="sha256-ObkvTH9n305pK&#43;CsIZDdDrUhZ0y718ny/h5wtkVVB/E="></script>
 <script src="/games/build-computer/circuit.fc6416af455af320e6ff40e644f5d613f4f6b90d06a58bb2ec252ddd578f7a03.js" integrity="sha256-/GQWr0Va8yDm/0DmRPXWE/T2uQ0GpYuy7CUt3VePegM="></script>
-<script src="/games/build-computer/build-computer.c60d405c10fa61c04d4e3508904900081d37ce653c251b73c495edcadd33988c.js" integrity="sha256-xg1AXBD6YcBNTjUIkEkACB03zmU8JRtzxJXtyt0zmIw="></script>
+<script src="/games/build-computer/build-computer.aa2c844706e584a2c2b55a370e0359370989e2f10d01a5ffe76b3921cab0a902.js" integrity="sha256-qiyERwblhKLCtVo3DgNZNwmJ4vENAaX/52s5IcqwqQI="></script>
 
       
 
