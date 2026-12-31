@@ -1,0 +1,167 @@
+/* Build Your Computer (CS 230). Colors and shared parts come from ../shared.css (.game-page). */
+.bc-page { max-width: 940px; --bc-board: #16304f; --bc-trace: #3d5f86; --bc-chip: #21446d; --bc-chip-ink: #c5d9ec; --bc-on: #7cc0f7; --bc-gold: #f5b83d; }
+body.dark .bc-page { --bc-board: #171a26; --bc-trace: #3c4560; --bc-chip: #262c3f; --bc-chip-ink: #c3cce0; }
+.bc-page [hidden] { display: none !important; }
+.bc-page .g-card { margin-bottom: 20px; }
+.bc-page .g-card p { margin: 0; }
+.bc-page .bc-h { display: block; margin: 0; font: 600 1.25rem/1.3 "IBM Plex Sans", system-ui, sans-serif; color: var(--g-navy); }
+.bc-page .bc-sub { font-size: .95rem; line-height: 1.5; color: var(--g-muted); }
+.bc-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 20px; margin-bottom: 14px; }
+.bc-row .g-btn { white-space: nowrap; }
+.bc-row { display: flex; gap: 8px; margin: 10px 0 4px; max-width: 460px; }
+.bc-input { flex: 1 1 auto; min-width: 0; padding: 10px 16px; border: 1.5px solid var(--g-line-strong); border-radius: 14px; background: var(--g-card); color: var(--g-ink);
+            font: 500 1rem/1.3 "IBM Plex Sans", system-ui, sans-serif; }
+.bc-input.g-mono { font-family: "IBM Plex Mono", ui-monospace, monospace; }
+.bc-input:focus { outline: none; border-color: var(--g-accent); box-shadow: 0 0 0 4px var(--g-ring); }
+#bc-code { text-transform: uppercase; letter-spacing: .08em; }
+.bc-page .bc-err { font-size: .9rem; color: var(--g-warn); }
+.bc-page .bc-err:empty { display: none; }
+.bc-link { padding: 2px 4px; border: 0; background: none; color: var(--g-accent); font: inherit; text-decoration: underline; cursor: pointer; }
+.bc-link:focus-visible, .bc-check input:focus-visible { outline: 2px solid var(--g-accent); outline-offset: 2px; border-radius: 4px; }
+.bc-check { display: flex; gap: 10px; align-items: baseline; margin: 12px 0; font-size: .95rem; }
+.bc-name { margin-top: 16px; }
+
+/* The machine: five chips on one board, joined by a trace that lights as parts are finished */
+.bc-page .bc-board { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0; margin: 0; padding: 26px 14px; border-radius: 18px; background: var(--bc-board); list-style: none; }
+.bc-part { position: relative; display: flex; justify-content: center; margin: 0; padding: 0 9px; }
+.bc-part + .bc-part::before { content: ""; position: absolute; top: 50%; left: -9px; width: 18px; height: 6px; margin-top: -3px; background: var(--bc-trace); }
+.bc-part.is-lit + .bc-part::before { background: var(--bc-on); }
+.bc-chip { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%; padding: 16px 6px 13px; border: 2px solid var(--bc-trace);
+           border-radius: 16px; background: var(--bc-chip); color: var(--bc-chip-ink); font: 600 .95rem/1.25 "IBM Plex Sans", system-ui, sans-serif; text-align: center; }
+button.bc-chip { cursor: pointer; touch-action: manipulation; transition: border-color .15s, background-color .3s; }
+button.bc-chip:hover { border-color: var(--bc-on); }
+button.bc-chip:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.bc-icon svg { display: block; width: 44px; height: 44px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.bc-part-note { font-weight: 400; font-size: .8rem; }
+.bc-part:not(.is-open):not(.is-lit) .bc-chip { border-style: dashed; }
+.bc-part.is-open .bc-chip { border-color: var(--bc-on); color: #fff; }
+.bc-part.is-lit .bc-chip { border-color: var(--bc-on); background: var(--bc-on); color: #0f2238; box-shadow: 0 0 26px rgba(124, 192, 247, .5); }
+.bc-part.is-expert .bc-chip { border-color: var(--bc-gold); box-shadow: 0 0 0 3px var(--bc-gold), 0 0 26px rgba(245, 184, 61, .45); }
+
+/* Levels */
+.bc-page .bc-levels { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0; padding: 0; list-style: none; }
+.bc-levels li { display: flex; align-items: center; gap: 8px; margin: 0; font-size: .9rem; color: var(--g-muted); }
+.bc-levels .is-now { font-weight: 600; color: var(--g-navy); }
+.bc-pips { display: inline-flex; gap: 3px; }
+.bc-pips i { width: 9px; height: 9px; border-radius: 50%; box-shadow: inset 0 0 0 1.5px var(--g-line-strong); }
+.bc-pips i.on { background: var(--g-accent); box-shadow: none; }
+
+/* Question */
+.bc-work, .bc-q > h3 { scroll-margin-top: 90px; }   /* clear the fixed site header */
+.bc-q { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 28px; align-items: start; }
+.bc-q > h3, .bc-q > .bc-sub { grid-column: 1 / -1; }
+.bc-q > h3 { margin: 0; font: 600 1.15rem/1.35 "IBM Plex Sans", system-ui, sans-serif; color: var(--g-ink); outline: none; }
+.bc-main { min-width: 0; margin-top: 12px; }
+.bc-side { margin-top: 12px; }
+.bc-draw { padding: 10px; border-radius: 16px; background: var(--g-tint); }
+.bc-svg { display: block; width: 100%; height: auto; margin: 0 auto; }
+.bc-wires path { fill: none; stroke: var(--g-muted); stroke-width: 3; stroke-linecap: round; }
+.bc-in { fill: var(--g-accent); }
+.bc-in-text, .bc-gate-text, .bc-out { text-anchor: middle; dominant-baseline: central; font: 700 17px "IBM Plex Mono", ui-monospace, monospace; }
+.bc-in-text { fill: var(--g-on-accent); }
+.bc-out { fill: var(--g-navy); }
+.bc-gate path, .bc-gate circle { fill: var(--g-card); stroke: var(--g-navy); stroke-width: 2.5; stroke-linejoin: round; }
+.bc-gate .bc-arc { fill: none; }
+.bc-gate.is-open path, .bc-gate.is-open circle { stroke: var(--g-warn); }
+.bc-gate.is-open path { stroke-dasharray: 6 4; }
+.bc-gate-text { fill: var(--g-navy); font-size: 14px; }
+.bc-gate-no { fill: var(--g-muted); font: 600 11.5px "IBM Plex Sans", system-ui, sans-serif; text-anchor: middle; }
+.bc-gate-no.is-side { text-anchor: start; }
+.bc-words { margin-top: 8px; font-size: .9rem; color: var(--g-muted); }
+.bc-page .bc-words ul { margin: 6px 0 0; padding-left: 1.2em; }
+.bc-page .bc-expr { padding: 16px 18px; border-radius: 16px; background: var(--g-tint); color: var(--g-navy); font-size: 1.1rem; font-weight: 600; line-height: 1.6; overflow-wrap: anywhere; }
+.bc-page .bc-table { display: table; width: auto; margin: 0; border-collapse: collapse; font-size: 1.05rem; }
+.bc-page .bc-table th, .bc-page .bc-table td { min-width: 38px; padding: 4px 8px; border: 0; border-bottom: 1px solid var(--g-line); background: none; text-align: center; vertical-align: middle; color: var(--g-ink); }
+.bc-page .bc-table th { font-weight: 700; color: var(--g-navy); border-bottom: 2px solid var(--g-line-strong); }
+.bc-page .bc-table .bc-outcell { border-left: 2px solid var(--g-line-strong); text-align: left; padding-left: 12px; }
+.bc-outcell b { display: inline-block; width: 40px; text-align: center; }
+.bc-bit { width: 48px; height: 36px; border: 1.5px solid var(--g-line-strong); border-radius: 10px; background: var(--g-card); color: var(--g-muted); font: 700 1.05rem/1 "IBM Plex Mono", ui-monospace, monospace;
+          cursor: pointer; touch-action: manipulation; }
+.bc-bit.is-set { color: var(--g-navy); border-color: var(--g-accent); }
+.bc-bit.is-1 { background: var(--g-accent); color: var(--g-on-accent); }
+.bc-bit:focus-visible { outline: 3px solid var(--g-accent); outline-offset: 2px; }
+.bc-bit:disabled { cursor: default; }
+.bc-page .bc-table .is-bad td { background: rgba(196, 106, 21, .13); }
+.bc-fix { margin-left: 8px; font: 600 .82rem/1 "IBM Plex Sans", system-ui, sans-serif; color: var(--g-warn); white-space: nowrap; }
+.bc-picks { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 14px; }
+.bc-picks label { display: flex; align-items: center; gap: 8px; margin: 0; font-weight: 600; }
+.bc-write { margin-top: 4px; }
+.bc-expr + .bc-write { margin-top: 16px; }
+.bc-write label { display: block; margin-bottom: 6px; font-weight: 600; }
+.bc-write .bc-input { width: 100%; font-size: 1.05rem; }
+.bc-keys { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.bc-keys button { min-width: 42px; height: 40px; padding: 0 12px; border: 1.5px solid var(--g-line-strong); border-radius: 10px; background: var(--g-card); color: var(--g-navy); font-weight: 600; cursor: pointer; touch-action: manipulation; }
+.bc-keys button:hover { background: var(--g-tint); }
+.bc-keys button:focus-visible { outline: 2px solid var(--g-accent); outline-offset: 2px; }
+.bc-page .bc-work .g-actions { justify-content: flex-start; margin-top: 16px; }
+
+.bc-feedback { margin-top: 16px; padding: 12px 16px; border-radius: 14px; background: var(--g-tint); line-height: 1.55; }
+.bc-feedback:empty { display: none; }
+.bc-page .bc-feedback p { margin-top: 4px; }
+.bc-feedback.is-good b { color: var(--g-good); }
+.bc-feedback.is-bad b, .bc-feedback.is-hint b { color: var(--g-warn); }
+.bc-feedback.is-lit { background: var(--bc-board); color: #fff; }
+.bc-feedback.is-lit b { font-size: 1.2rem; color: var(--bc-gold); }
+
+/* Class */
+.bc-clan-me { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px 24px; margin-bottom: 18px; font-size: .95rem; }
+.bc-clan-me label { margin: 0; }
+.bc-clans { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 14px; align-items: start; }
+.bc-clan { padding: 14px 16px; border: 1.5px solid var(--g-line); border-radius: 18px; }
+.bc-clan.is-mine { border-color: var(--g-accent); }
+.bc-clan h3 { margin: 0 0 10px; font: 600 1.05rem/1.3 "IBM Plex Sans", system-ui, sans-serif; color: var(--g-navy); overflow-wrap: anywhere; }
+.bc-mini { display: grid; grid-template-columns: repeat(5, 1fr); gap: 5px; margin-bottom: 10px; padding: 8px; border-radius: 12px; background: var(--bc-board); }
+.bc-mini > span { position: relative; display: flex; flex-direction: column; align-items: center; padding: 6px 0 4px; border-radius: 8px; color: #fff;
+                  background: linear-gradient(to top, #2f79b8 var(--fill), var(--bc-chip) var(--fill)); }
+.bc-mini > .is-full { background: var(--bc-on); color: #0f2238; }
+.bc-mini svg { width: 22px; height: 22px; stroke-width: 2.4; }
+.bc-mini small { font: 600 .72rem/1.4 "IBM Plex Mono", ui-monospace, monospace; }
+.bc-page .bc-people { margin: 0; padding: 0; list-style: none; }
+.bc-people li { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 0; padding: 5px 0; font-size: .95rem; }
+.bc-people li + li { border-top: 1px solid var(--g-line); }
+.bc-person { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.bc-people .is-me .bc-person { font-weight: 600; }
+.bc-dots { display: inline-flex; flex: none; gap: 4px; }
+.bc-dots i { width: 13px; height: 13px; border-radius: 4px; box-shadow: inset 0 0 0 1.5px var(--g-line-strong); }
+.bc-dots i.on { background: var(--g-accent); box-shadow: none; }
+.bc-dots i.gold { box-shadow: 0 0 0 2px var(--bc-gold); }
+
+@media (max-width: 699px) {
+  .bc-page .bc-board { grid-template-columns: 1fr; padding: 16px 14px; }
+  .bc-part { padding: 7px 0; }
+  .bc-part + .bc-part::before { top: -7px; left: 40px; width: 6px; height: 14px; margin: 0; }
+  .bc-chip { display: grid; grid-template-columns: auto 1fr; justify-items: start; gap: 0 14px; padding: 9px 16px; text-align: left; }
+  .bc-icon { grid-row: 1 / 3; }
+  .bc-icon svg { width: 36px; height: 36px; }
+  .bc-part-name { align-self: end; } .bc-part-note { align-self: start; }
+  .bc-mini .bc-icon { grid-row: auto; } .bc-mini svg { width: 22px; height: 22px; }
+  .bc-q { grid-template-columns: minmax(0, 1fr); }
+  .bc-draw { padding: 6px; } .bc-svg { max-height: 66vh; }
+}
+@media (prefers-reduced-motion: reduce) { button.bc-chip { transition: none; } }
+
+/* Heroes, roles, Day 1 */
+.bc-hero { flex: none; display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 10px; background: var(--g-tint); color: var(--g-navy); font-weight: 700; overflow: hidden; }
+.bc-hero img { display: block; width: 100%; height: 100%; }
+.bc-role { display: inline-block; white-space: nowrap; margin-left: 6px; padding: 1px 7px; border-radius: 99px; background: var(--bc-gold); color: #3d2700; font-weight: 600; font-size: .72rem; }
+.bc-open { flex-wrap: wrap; max-width: none; }
+.bc-live { margin: 0 0 8px; font: 400 1.5rem/1.2 "Titan One", "IBM Plex Sans", sans-serif; color: var(--g-accent); }
+.bc-page.is-live .bc-map, .bc-page.is-live .g-about { display: none; }
+.bc-code-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 12px 0; }
+.bc-code-row b { font-size: 1.5rem; letter-spacing: .04em; } [data-mycode] { user-select: all; -webkit-user-select: all; }
+.bc-live + .bc-h { margin-top: 14px; }
+
+/* Next step, stars, folded sections */
+.bc-page .bc-map .bc-next { margin: 0 0 14px; font-size: 1.05rem; line-height: 1.5; }
+.bc-next b { color: var(--g-navy); }
+.bc-clan h3 { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+.bc-total { flex: none; font-size: .9rem; color: var(--g-muted); font-variant-numeric: tabular-nums; }
+.bc-stars { display: inline-flex; gap: 1px; margin-top: 2px; }
+.bc-page .bc-stars svg { display: block; width: 13px; height: 13px; fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linejoin: round; }
+.bc-stars i { opacity: .55; } .bc-stars i.on { opacity: 1; }
+.bc-page .bc-stars i.on svg { fill: var(--bc-gold); stroke: #6b4700; }
+.bc-legend { margin-bottom: 12px !important; } .bc-legend span { font-weight: 600; color: var(--g-ink); }
+.bc-page .bc-news { display: grid; gap: 4px; margin: 0 0 16px; padding: 0; list-style: none; font-size: .95rem; }
+.bc-news li { display: flex; gap: 8px; align-items: center; margin: 0; } .bc-page .bc-news svg { width: 18px; height: 18px; }
+.bc-page summary.bc-h { min-height: 32px; cursor: pointer; } .bc-page summary.bc-h:focus-visible { outline: 2px solid var(--g-accent); outline-offset: 4px; border-radius: 6px; }
+.bc-you details[open] summary { margin-bottom: 10px; } .bc-rules { padding: 0 4px; }

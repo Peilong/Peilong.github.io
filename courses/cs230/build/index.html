@@ -589,7 +589,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=IBM+Plex+Sans:wght@400;600;700&family=Rubik:wght@500;600;700&family=Titan+One&display=swap">
 <link rel="stylesheet" href="/games/shared.331d6b24821e7ce94cbb62664fecd064ad34e5e015e08fd8389bcbcc40c39d5a.css" integrity="sha256-Mx1rJIIefOlMu2JmT&#43;zQZK005eAV4I/YOJvLzEDDnVo=">
-<link rel="stylesheet" href="/games/build-computer/build-computer.85d4cb6b1714a7cac806183a27582db1f5b6c6ab79df366b31021d269503c521.css" integrity="sha256-hdTLaxcUp8rIBhg6J1gtsfW2xqt53zZrMQIdJpUDxSE=">
+<link rel="stylesheet" href="/games/build-computer/build-computer.3670e46bdc5a3ba4756f2635d4c143a614f3af77e3bb5bde8c5bae5c33c20d03.css" integrity="sha256-NnDka9xaO6R1byY11MFDphTzr3fju1vejFuuXDPCDQM=">
 
 <div class="universal-wrapper game-page bc-page" id="buildcomputer" data-api="https://bitflip-leaderboard.bitflip-leaderboard.workers.dev" data-canvas="https://etown.instructure.com/courses/26521/assignments/482415" data-canvas-title="Day 1: Hero code">
   <a class="games-back" href="/courses/cs230/">&larr; CS 230</a>
@@ -624,6 +624,7 @@
       <h2 class="bc-h" id="bc-map-h" data-map-title>The machine</h2>
       <p class="bc-sub" data-map-sub>Five parts, one for each project.</p>
     </div>
+    <p class="bc-next" data-next hidden></p>
     <ol class="bc-board" data-board></ol>
     <form class="bc-name" data-name-form hidden novalidate>
       <label for="bc-name">Pick a nickname your classmates will see. It does not have to be your real name.</label>
@@ -647,46 +648,50 @@
 
   <section class="g-card bc-class" data-class hidden aria-labelledby="bc-class-h">
     <div class="bc-head">
-      <h2 class="bc-h" id="bc-class-h">Your class</h2>
+      <h2 class="bc-h" id="bc-class-h">Clan war</h2>
       <p class="bc-sub" data-class-sub></p>
     </div>
     <div class="bc-clan-me" data-clan-me></div>
+    <p class="bc-sub bc-legend" data-legend hidden>Each part can earn a Clan three stars: <span>everyone lit it</span>, <span>a Full Clear in the Bug Hunt</span>, and <span>a Raid at Proficient or better</span>. Project 5 has no Raid, so it has two. Stars are for bragging rights, not for grades.</p>
+    <ul class="bc-news" data-news aria-label="Latest stars" hidden></ul>
     <div class="bc-clans" data-clans></div>
   </section>
 
-  <section class="g-card bc-you" data-you hidden aria-labelledby="bc-you-h">
-    <h2 class="bc-h" id="bc-you-h">Your settings</h2>
+  <section class="g-card bc-you" data-you hidden>
+    <details><summary class="bc-h">Your code and settings</summary>
     <p class="bc-sub">Nickname: <b data-you-name></b> <button type="button" class="bc-link" data-rename>Change</button></p>
     <p class="bc-sub">Your code: <b class="g-mono" data-mycode></b> <button type="button" class="bc-link" data-copy>Copy</button>. It signs you in on any device. Do not share it.</p>
     <p><button type="button" class="g-btn g-btn-small" data-hero>Make my hero</button></p>
     <label class="bc-check"><input type="checkbox" data-private> Hide me from the class list. My lit parts still count in the totals.</label>
     <button type="button" class="g-btn g-btn-small g-btn-ghost" data-signout>Sign out on this device</button>
     <p class="bc-err" data-you-msg role="status"></p>
+    </details>
   </section>
 
   
   
   <script type="application/json" data-scripts>{"css":"/games/day1/day1.47c7ab725bbbf1799c6771e328d4ae89fbef2ddf341a9401e70746127ceb62b9.css","js":["/games/day1/vendor/three-lite.a5fffaf2d4d633f197e2eed12884a63dc1826e6c51fb130ef01349ee30882833.js","/games/day1/hero.fd54106382bc5398fa2f41bfb4dfc6ca08670ae1f29b0dca0b904eb3e2cc55e8.js","/games/day1/phone.eaf5ebdc3d111d38c298eb6fbe0c388d4e3ae97b0de9e74e635575fcfba1ee5b.js"]}</script>
 
-  <div class="g-about article-style"><h2 id="how-it-works">How it works</h2>
+  <details class="g-about bc-rules" data-rules open><summary class="bc-h">Rules</summary><div class="article-style"><h2 id="how-it-works">How it works</h2>
 <ul>
 <li><strong>Your map shows how far you are.</strong> The computer has five parts, one per project: logic gates, ALU, memory, assembly, and the full computer. A part lights up when you finish its <strong>Standard</strong> level. Your progress is saved to your code, so you can switch devices anytime.</li>
 <li><strong>The questions adjust to you.</strong> Two right answers in a row move you up a level. Two misses in a row give you an easier question on the same skill. <strong>Expert</strong> is there if you want more.</li>
 <li><strong>Your class can see your machine.</strong> Classmates see your nickname and which parts you have lit. They never see your misses, your scores or your real name. You can hide yourself from the list at any time.</li>
-<li><strong>Your hero and your Clan come from Day 1.</strong> You make your hero in the first class, and you can change it at any time under Your settings.</li>
+<li><strong>Your hero and your Clan come from Day 1.</strong> You make your hero in the first class, and you can change it at any time under Your code and settings.</li>
 <li><strong>Your hero code is your key.</strong> The page makes a private code for you when you join. Submit it once in Canvas so Dr. Li can give you credit, and use it to sign in on any other device.</li>
+<li><strong>Your Clan earns stars.</strong> Each part has three: everyone in the Clan lit it, the Clan got a Full Clear, and its Raid was Proficient or better. Classmates see only the stars you have, never a score. Stars do not change any grade.</li>
 <li><strong>You can always come back.</strong> Try as many questions as you like. Every try is a new question, there is no clock, and a miss never takes away anything you have earned.</li>
 </ul>
 <h2 id="how-it-counts">How it counts</h2>
 <p>Each part you light is worth 1% of your course grade, up to 5%. Only the Standard level counts, so Expert is never needed for credit. See <a href="/courses/cs230/grading/">Grading Policies</a> for the rest of the course grade.</p>
 <h2 id="writing-expressions">Writing expressions</h2>
 <p>Use <code>a</code>, <code>b</code> and <code>c</code> with <code>AND</code>, <code>OR</code>, <code>NOT</code> and parentheses. Shorter forms work too: <code>ab' + c</code>, <code>a &amp; !b | c</code> and <code>Or(And(a, Not(b)), c)</code> all mean the same thing. A typing mistake never counts as a miss.</p>
-</div>
+</div></details>
 </div>
 
 <script src="/games/shared.39b92f4c7f67df4e692be0ac2190dd0eb521674cbbd7c9f2fe1e70b6455507f1.js" integrity="sha256-ObkvTH9n305pK&#43;CsIZDdDrUhZ0y718ny/h5wtkVVB/E="></script>
 <script src="/games/build-computer/circuit.fc6416af455af320e6ff40e644f5d613f4f6b90d06a58bb2ec252ddd578f7a03.js" integrity="sha256-/GQWr0Va8yDm/0DmRPXWE/T2uQ0GpYuy7CUt3VePegM="></script>
-<script src="/games/build-computer/build-computer.b860c04b06c203a88df5275260ad40a8a6f7b8e3ccd72fad5390e84712dffa34.js" integrity="sha256-uGDASwbCA6iN9SdSYK1AqKb3uOPM1y&#43;tU5DoRxLf&#43;jQ="></script>
+<script src="/games/build-computer/build-computer.25d176744142134f9e34fa95c82da9ce61992be2345c1fd0701b98af5522cc12.js" integrity="sha256-JdF2dEFCE0&#43;eNPqVyC2pzmGZK&#43;I0XB/QcBuYr1UizBI="></script>
 
       
 
