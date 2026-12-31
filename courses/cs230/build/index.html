@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="en-us">
+
+<head>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="generator" content="Source Themes Academic 4.6.3">
+
+  
+
+  
+  
+  
+  
+  
+    
+    
+    
+  
+  
+
+  <meta name="author" content="Peilong Li">
+
+  
+  
+  
+    
+  
+  <meta name="description" content="Light up the five parts of a computer, one short challenge at a time. Each part goes with one of our projects.">
+
+  
+  <link rel="alternate" hreflang="en-us" href="https://Peilong.github.io/courses/cs230/build/">
+
+  
+
+
+  
+  
+  
+  <meta name="theme-color" content="#2962ff">
+  
+
+  
+  
+  
+  
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.8.6/css/academicons.min.css" integrity="sha256-uFVgMKfistnJAfoCUQigIl+JfUaP47GrRKjf6CTPVmw=" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css" integrity="sha256-+N4/V/SbAFiW1MPBCXnfnP9QSN3+Keu+NlB+0ev/YKQ=" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.css" integrity="sha256-Vzbj7sDDS/woiFS3uNKo8eIuni59rjyNGtXfstRzStA=" crossorigin="anonymous">
+
+    
+    
+    
+      
+    
+    
+      
+      
+        
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.10/styles/github.min.css" crossorigin="anonymous" title="hl-light">
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.10/styles/dracula.min.css" crossorigin="anonymous" title="hl-dark" disabled>
+        
+      
+    
+
+    
+
+    
+
+  
+
+  
+  
+  
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat:400,700%7CRoboto:400,400italic,700%7CRoboto+Mono&display=swap">
+  
+
+  
+  
+  
+  
+  <link rel="stylesheet" href="/css/academic.css">
+
+  
+
+
+
+
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-VNGHD0MGZ7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+
+  function gtag() {
+      dataLayer.push(arguments);
+  }
+
+  function trackOutboundLink(url) {
+    gtag('event', 'click', {
+         'event_category': 'outbound',
+         'event_label': url,
+         'transport_type': 'beacon',
+         'event_callback': function () {
+           document.location = url;
+         }
+    });
+    console.debug("Outbound link clicked: " + url);
+  }
+
+  function onClickCallback(event) {
+    if ((event.target.tagName !== 'A') || (event.target.host === window.location.host)) {
+      return;
+    }
+    trackOutboundLink(event.target);  
+  }
+
+  gtag('js', new Date());
+  gtag('config', 'G-VNGHD0MGZ7', {});
+
+  
+  document.addEventListener('click', onClickCallback, false);
+</script>
+
+
+  
+
+
+  
+
+  <link rel="manifest" href="/index.webmanifest">
+  <link rel="icon" type="image/png" href="/img/icon-32.png">
+  <link rel="apple-touch-icon" type="image/png" href="/img/icon-192.png">
+
+  <link rel="canonical" href="https://Peilong.github.io/courses/cs230/build/">
+
+  
+  
+  
+  
+    
+    
+  
+  
+  <meta property="twitter:card" content="summary">
+  
+  <meta property="twitter:site" content="@@LiPeilong">
+  <meta property="twitter:creator" content="@@LiPeilong">
+  
+  <meta property="og:site_name" content="Peilong Li">
+  <meta property="og:url" content="https://Peilong.github.io/courses/cs230/build/">
+  <meta property="og:title" content="Build Your Computer | Peilong Li">
+  <meta property="og:description" content="Light up the five parts of a computer, one short challenge at a time. Each part goes with one of our projects."><meta property="og:image" content="https://Peilong.github.io/img/icon-192.png">
+  <meta property="twitter:image" content="https://Peilong.github.io/img/icon-192.png"><meta property="og:locale" content="en-us">
+  
+    
+      <meta property="article:published_time" content="2026-12-29T00:00:00-05:00">
+    
+    <meta property="article:modified_time" content="2026-12-29T00:00:00-05:00">
+  
+
+  
+
+
+
+  
+
+
+  
+
+
+  
+<style>
+   
+  #navbar-main { transition: background-color .2s ease, box-shadow .2s ease; }
+  body.dark #navbar-main,
+  body.dark #navbar-main .navbar-collapse { background-color: #21222c; }
+  body.dark #navbar-main { box-shadow: 0 1px 0 rgba(255,255,255,.08), 0 .125rem .5rem rgba(0,0,0,.35); }
+  body.dark #navbar-main .navbar-brand,
+  body.dark #navbar-main .navbar-brand:hover,
+  body.dark #navbar-main .navbar-brand:focus { color: #f8f8f2; }
+  body.dark #navbar-main .navbar-nav .nav-link,
+  body.dark #navbar-main .navbar-toggler { color: rgba(248,248,242,.78); }
+  body.dark #navbar-main .navbar-nav .nav-link:hover,
+  body.dark #navbar-main .navbar-nav .nav-link:focus,
+  body.dark #navbar-main .navbar-toggler:hover { color: #fff; }
+  body.dark #navbar-main .navbar-nav .nav-link.active { color: #82b1ff !important; }
+  body.dark #navbar-main .dropdown-menu,
+  body.dark #navbar-main .dropdown-item { background-color: #21222c !important; color: rgba(248,248,242,.85) !important; }
+  body.dark #navbar-main .dropdown-menu { border-color: rgba(255,255,255,.12); }
+  body.dark #navbar-main .dropdown-item:hover,
+  body.dark #navbar-main .dropdown-item:focus { background-color: #2c2e3b !important; color: #fff !important; }
+  body.dark #navbar-main .dropdown-item.active,
+  body.dark #navbar-main .i18n-active { color: #82b1ff !important; }
+
+  .newsletter-signup { margin: 2.5rem 0 1.5rem; padding: 1.25rem 1.5rem; border: 1px solid rgba(0,0,0,.12); border-radius: .5rem; background: rgba(0,0,0,.025); }
+  body.dark .newsletter-signup { border-color: rgba(255,255,255,.18); background: rgba(255,255,255,.04); }
+  .newsletter-signup .newsletter-title { margin: 0 0 .35rem; font-size: 1.2rem; }
+  .newsletter-signup .newsletter-blurb { font-size: .95rem; margin-bottom: .75rem; }
+  .newsletter-signup .btn-primary { color: #fff; }
+  .newsletter-signup .newsletter-note { font-size: .8rem; margin: .6rem 0 0; opacity: .8; }
+   
+  .visitor-map { margin: 0 auto 1.5rem; text-align: center; }
+  .visitor-map .visitor-map-title { margin: 0 0 .5rem; font-size: .75rem; letter-spacing: .02em; opacity: .75; }
+  .visitor-map .visitor-map-card { display: inline-block; position: relative; border-radius: .75rem; overflow: hidden;
+    background: #1c3352; box-shadow: 0 1px 3px rgba(28,51,82,.25); line-height: 0; }
+  .visitor-map #mapmyvisitors-widget { border: 0 !important; }
+   
+  .visitor-map .visitor-map-card::after { content: ""; position: absolute; left: 0; bottom: 0; width: 24px; height: 48px;
+    background: #1c3352; pointer-events: none; z-index: 2; }
+</style>
+
+
+  <title>Build Your Computer | Peilong Li</title>
+
+</head>
+
+<body id="top" data-spy="scroll" data-offset="70" data-target="#TableOfContents" >
+
+  <aside class="search-results" id="search">
+  <div class="container">
+    <section class="search-header">
+
+      <div class="row no-gutters justify-content-between mb-3">
+        <div class="col-6">
+          <h1>Search</h1>
+        </div>
+        <div class="col-6 col-search-close">
+          <a class="js-search" href="#"><i class="fas fa-times-circle text-muted" aria-hidden="true"></i></a>
+        </div>
+      </div>
+
+      <div id="search-box">
+        
+        <input name="q" id="search-query" placeholder="Search..." autocapitalize="off"
+        autocomplete="off" autocorrect="off" spellcheck="false" type="search">
+        
+      </div>
+
+    </section>
+    <section class="section-search-results">
+
+      <div id="search-hits">
+        
+      </div>
+
+    </section>
+  </div>
+</aside>
+
+
+  
+
+<nav class="navbar navbar-expand-lg navbar-light compensate-for-scrollbar" id="navbar-main">
+  <div class="container">
+
+    
+    <div class="d-none d-lg-inline-flex">
+      <a class="navbar-brand" href="/">Peilong Li</a>
+    </div>
+    
+
+    
+    <button type="button" class="navbar-toggler" data-toggle="collapse"
+            data-target="#navbar-content" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
+    <span><i class="fas fa-bars"></i></span>
+    </button>
+    
+
+    
+    <div class="navbar-brand-mobile-wrapper d-inline-flex d-lg-none">
+      <a class="navbar-brand" href="/">Peilong Li</a>
+    </div>
+    
+
+    
+    
+    <div class="navbar-collapse main-menu-item collapse justify-content-start" id="navbar-content">
+
+      
+      <ul class="navbar-nav d-md-inline-flex">
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+        
+        
+        
+        
+        
+          
+          
+          
+            
+          
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/#about"><span>Home</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+        
+        
+        
+        
+        
+          
+          
+          
+            
+          
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/#grants"><span>Grants</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+        
+        
+        
+        
+        
+          
+          
+          
+            
+          
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/#awards"><span>Honor & Awards</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+        
+        
+        
+        
+        
+          
+          
+          
+            
+          
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/#service"><span>Service</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+        
+        
+        
+        
+        
+
+        <li class="nav-item">
+          <a class="nav-link  active" href="/courses/"><span>Courses</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+        
+        
+        
+        
+        
+          
+          
+          
+            
+          
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/#publications"><span>Publications</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+        
+        
+        
+        
+        
+          
+          
+          
+            
+          
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/#posts"><span>Writing</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+            
+          
+        
+
+        
+        
+        
+        
+        
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="https://bluejayadal.github.io/" target="_blank" rel="noopener"><span>Research Lab</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+        
+        
+        
+        
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/games/"><span>Games</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+        
+        
+        
+        
+        
+          
+          
+          
+            
+          
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/#contact"><span>Contact</span></a>
+        </li>
+
+        
+        
+
+      
+
+        
+      </ul>
+    </div>
+
+    <ul class="nav-icons navbar-nav flex-row ml-auto d-flex pl-md-2">
+      
+      <li class="nav-item">
+        <a class="nav-link js-search" href="#"><i class="fas fa-search" aria-hidden="true"></i></a>
+      </li>
+      
+
+      
+      <li class="nav-item">
+        <a class="nav-link js-dark-toggle" href="#"><i class="fas fa-moon" aria-hidden="true"></i></a>
+      </li>
+      
+
+      
+
+    </ul>
+
+  </div>
+</nav>
+
+
+  
+
+
+
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=IBM+Plex+Sans:wght@400;600;700&family=Rubik:wght@500;600;700&family=Titan+One&display=swap">
+<link rel="stylesheet" href="/games/shared.331d6b24821e7ce94cbb62664fecd064ad34e5e015e08fd8389bcbcc40c39d5a.css" integrity="sha256-Mx1rJIIefOlMu2JmT&#43;zQZK005eAV4I/YOJvLzEDDnVo=">
+<link rel="stylesheet" href="/games/build-computer/build-computer.85d4cb6b1714a7cac806183a27582db1f5b6c6ab79df366b31021d269503c521.css" integrity="sha256-hdTLaxcUp8rIBhg6J1gtsfW2xqt53zZrMQIdJpUDxSE=">
+
+<div class="universal-wrapper game-page bc-page" id="buildcomputer" data-api="https://bitflip-leaderboard.bitflip-leaderboard.workers.dev" data-canvas="https://etown.instructure.com/courses/26521/assignments/482415" data-canvas-title="Day 1: Hero code">
+  <a class="games-back" href="/courses/cs230/">&larr; CS 230</a>
+  <h1>Build Your Computer</h1>
+  <p class="g-lead">Light up the five parts of a computer, one short challenge at a time. Each part goes with one of our projects.</p>
+  <noscript><p>This page needs JavaScript.</p></noscript>
+
+  <section class="g-card bc-signin" data-signin hidden>
+    <form data-code-form novalidate>
+      <p class="bc-live" data-live hidden>The class game is on! Scan the QR code on the big screen, or type the class code under it.</p>
+      <label class="bc-h" for="bc-code">Enter your code</label>
+      <p class="bc-sub">Coming back? Type your own code, which looks like K7QM-2XRD.</p>
+      <div class="bc-row">
+        <input id="bc-code" class="bc-input g-mono" data-code type="text" maxlength="12" autocomplete="off" autocapitalize="characters" spellcheck="false" enterkeyhint="go">
+        <button type="submit" class="g-btn" data-enter>Open my map</button>
+      </div>
+      <p class="bc-err" data-code-msg role="alert"></p>
+      <p class="bc-sub">Lost it? Open your submission of “Day 1: Hero code” in Canvas, or ask Dr. Li. Your progress stays.</p>
+    </form>
+  </section>
+
+  <section class="g-card bc-link-card" data-link hidden aria-labelledby="bc-link-h">
+    <h2 class="bc-h" id="bc-link-h">Get your credit: tell Canvas which hero is yours</h2>
+    <p class="bc-sub">Copy your hero code, then paste it into “Day 1: Hero code” in Canvas and submit. Only you and Dr. Li can see it there. It is also your key to this page on any other device, so do not share it.</p>
+    <p class="bc-code-row"><b class="g-mono" data-mycode></b> <button type="button" class="g-btn g-btn-small" data-copy>Copy</button>
+      <a class="g-btn g-btn-small g-btn-ghost" href="https://etown.instructure.com/courses/26521/assignments/482415" target="_blank" rel="noopener">Open Canvas</a></p>
+    <p class="bc-sub">This box goes away after Dr. Li has linked the class.</p>
+  </section>
+
+  <section class="g-card bc-map" aria-labelledby="bc-map-h">
+    <div class="bc-head">
+      <h2 class="bc-h" id="bc-map-h" data-map-title>The machine</h2>
+      <p class="bc-sub" data-map-sub>Five parts, one for each project.</p>
+    </div>
+    <ol class="bc-board" data-board></ol>
+    <form class="bc-name" data-name-form hidden novalidate>
+      <label for="bc-name">Pick a nickname your classmates will see. It does not have to be your real name.</label>
+      <div class="bc-row">
+        <input id="bc-name" class="bc-input" data-name type="text" maxlength="16" autocomplete="off" spellcheck="false">
+        <button type="submit" class="g-btn g-btn-small">Save</button>
+      </div>
+      <p class="bc-err" data-name-msg role="alert"></p>
+    </form>
+  </section>
+
+  <section class="g-card bc-work" data-work hidden aria-labelledby="bc-work-h">
+    <div class="bc-head">
+      <h2 class="bc-h" id="bc-work-h" data-work-title></h2>
+      <ul class="bc-levels" data-levels></ul>
+    </div>
+    <div data-question></div>
+    <div class="bc-feedback" data-feedback role="status"></div>
+    <div class="g-actions" data-actions></div>
+  </section>
+
+  <section class="g-card bc-class" data-class hidden aria-labelledby="bc-class-h">
+    <div class="bc-head">
+      <h2 class="bc-h" id="bc-class-h">Your class</h2>
+      <p class="bc-sub" data-class-sub></p>
+    </div>
+    <div class="bc-clan-me" data-clan-me></div>
+    <div class="bc-clans" data-clans></div>
+  </section>
+
+  <section class="g-card bc-you" data-you hidden aria-labelledby="bc-you-h">
+    <h2 class="bc-h" id="bc-you-h">Your settings</h2>
+    <p class="bc-sub">Nickname: <b data-you-name></b> <button type="button" class="bc-link" data-rename>Change</button></p>
+    <p class="bc-sub">Your code: <b class="g-mono" data-mycode></b> <button type="button" class="bc-link" data-copy>Copy</button>. It signs you in on any device. Do not share it.</p>
+    <p><button type="button" class="g-btn g-btn-small" data-hero>Make my hero</button></p>
+    <label class="bc-check"><input type="checkbox" data-private> Hide me from the class list. My lit parts still count in the totals.</label>
+    <button type="button" class="g-btn g-btn-small g-btn-ghost" data-signout>Sign out on this device</button>
+    <p class="bc-err" data-you-msg role="status"></p>
+  </section>
+
+  
+  
+  <script type="application/json" data-scripts>{"css":"/games/day1/day1.73c3e8520b7818c6108ee13e08f7fe29d7c6b89ea42c5a5d836f184de4344920.css","js":["/games/day1/vendor/three-lite.a5fffaf2d4d633f197e2eed12884a63dc1826e6c51fb130ef01349ee30882833.js","/games/day1/hero.fd54106382bc5398fa2f41bfb4dfc6ca08670ae1f29b0dca0b904eb3e2cc55e8.js","/games/day1/phone.3dbc615368bf2072dce760fbad76e3fcd8670dc64104fc0522551edd83671bf1.js"]}</script>
+
+  <div class="g-about article-style"><h2 id="how-it-works">How it works</h2>
+<ul>
+<li><strong>Your map shows how far you are.</strong> The computer has five parts, one per project: logic gates, ALU, memory, assembly, and the full computer. A part lights up when you finish its <strong>Standard</strong> level. Your progress is saved to your code, so you can switch devices anytime.</li>
+<li><strong>The questions adjust to you.</strong> Two right answers in a row move you up a level. Two misses in a row give you an easier question on the same skill. <strong>Expert</strong> is there if you want more.</li>
+<li><strong>Your class can see your machine.</strong> Classmates see your nickname and which parts you have lit. They never see your misses, your scores or your real name. You can hide yourself from the list at any time.</li>
+<li><strong>Your hero and your Clan come from Day 1.</strong> You make your hero in the first class, and you can change it at any time under Your settings.</li>
+<li><strong>Your hero code is your key.</strong> The page makes a private code for you when you join. Submit it once in Canvas so Dr. Li can give you credit, and use it to sign in on any other device.</li>
+<li><strong>You can always come back.</strong> Try as many questions as you like. Every try is a new question, there is no clock, and a miss never takes away anything you have earned.</li>
+</ul>
+<h2 id="how-it-counts">How it counts</h2>
+<p>Each part you light is worth 1% of your course grade, up to 5%. Only the Standard level counts, so Expert is never needed for credit. See <a href="/courses/cs230/grading/">Grading Policies</a> for the rest of the course grade.</p>
+<h2 id="writing-expressions">Writing expressions</h2>
+<p>Use <code>a</code>, <code>b</code> and <code>c</code> with <code>AND</code>, <code>OR</code>, <code>NOT</code> and parentheses. Shorter forms work too: <code>ab' + c</code>, <code>a &amp; !b | c</code> and <code>Or(And(a, Not(b)), c)</code> all mean the same thing. A typing mistake never counts as a miss.</p>
+</div>
+</div>
+
+<script src="/games/shared.39b92f4c7f67df4e692be0ac2190dd0eb521674cbbd7c9f2fe1e70b6455507f1.js" integrity="sha256-ObkvTH9n305pK&#43;CsIZDdDrUhZ0y718ny/h5wtkVVB/E="></script>
+<script src="/games/build-computer/circuit.fc6416af455af320e6ff40e644f5d613f4f6b90d06a58bb2ec252ddd578f7a03.js" integrity="sha256-/GQWr0Va8yDm/0DmRPXWE/T2uQ0GpYuy7CUt3VePegM="></script>
+<script src="/games/build-computer/build-computer.b860c04b06c203a88df5275260ad40a8a6f7b8e3ccd72fad5390e84712dffa34.js" integrity="sha256-uGDASwbCA6iN9SdSYK1AqKb3uOPM1y&#43;tU5DoRxLf&#43;jQ="></script>
+
+      
+
+    
+    
+
+    
+    
+    
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js" integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.imagesloaded/4.1.4/imagesloaded.pkgd.min.js" integrity="sha256-lqvxZrPLtfffUl2G/e7szqSvPBILGbwmsGE1MKlOi0Q=" crossorigin="anonymous"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.isotope/3.0.6/isotope.pkgd.min.js" integrity="sha256-CBrpuqrMhXwcLLUd5tvQ4euBHCdh7wGlDfNz8vbu/iI=" crossorigin="anonymous"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.js" integrity="sha256-yt2kYMy0w8AbtF89WXb2P1rfjcP/HTHLT7097U8Y5b8=" crossorigin="anonymous"></script>
+
+      
+
+      
+        
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.10/highlight.min.js" integrity="sha256-1zu+3BnLYV9LdiY85uXMzii3bdrkelyp37e0ZyTAQh0=" crossorigin="anonymous"></script>
+        
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.10/languages/r.min.js"></script>
+        
+      
+
+      
+      
+    
+
+    
+    
+
+    
+    
+    <script>const code_highlighting = true;</script>
+    
+
+    
+    
+    
+    
+    
+    
+    <script>
+      const search_config = {"indexURI":"/index.json","minLength":1,"threshold":0.3};
+      const i18n = {"no_results":"No results found","placeholder":"Search...","results":"results found"};
+      const content_type = {
+        'post': "Posts",
+        'project': "Projects",
+        'publication' : "Publications",
+        'talk' : "Talks"
+        };
+    </script>
+    
+
+    
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/4.1.1/anchor.min.js" integrity="sha256-pB/deHc9CGfFpJRjC43imB29Rse8tak+5eXqntO94ck=" crossorigin="anonymous"></script>
+    <script>
+      anchors.add();
+    </script>
+    
+
+    
+    
+    <script id="search-hit-fuse-template" type="text/x-template">
+      <div class="search-hit" id="summary-{{key}}">
+      <div class="search-hit-content">
+        <div class="search-hit-name">
+          <a href="{{relpermalink}}">{{title}}</a>
+          <div class="article-metadata search-hit-type">{{type}}</div>
+          <p class="search-hit-description">{{snippet}}</p>
+        </div>
+      </div>
+      </div>
+    </script>
+    
+
+    
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/fuse.js/3.2.1/fuse.min.js" integrity="sha256-VzgmKYmhsGNNN4Ph1kMW+BjoYJM2jV5i4IlFoeZA9XI=" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mark.js/8.11.1/jquery.mark.min.js" integrity="sha256-4HLtjeVgH0eIB3aZ9mLYF6E8oU5chNdjU6p6rrXpl9U=" crossorigin="anonymous"></script>
+    
+
+    
+    
+
+    
+    
+
+    
+    
+    
+    
+    
+    
+    
+    
+    
+      
+    
+    
+    
+    
+    <script src="/js/academic.min.3227ab49eed49815d1b4ba40154f74e7.js"></script>
+
+    
+
+
+
+
+
+
+  
+  
+
+  
+<div id="modal" class="modal fade" role="dialog">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Cite</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+        <pre><code class="tex hljs"></code></pre>
+      </div>
+      <div class="modal-footer">
+        <a class="btn btn-outline-primary my-1 js-copy-cite" href="#" target="_blank">
+          <i class="fas fa-copy"></i> Copy
+        </a>
+        <a class="btn btn-outline-primary my-1 js-download-cite" href="#" target="_blank">
+          <i class="fas fa-download"></i> Download
+        </a>
+        <div id="modal-error"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

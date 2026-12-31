@@ -426,9 +426,9 @@ Failure to adhere to the established community expectations around safety will r
 &lt;p&gt;All course announcements will be sent to your Etown email accounts via Canvas Announcements. You are responsible for signing up for this service and checking your emails regularly.&lt;/p&gt;
 &lt;p&gt;I have created a Microsoft Teams channel (&lt;a href=&#34;https://teams.microsoft.com/l/team/19%3aa8cdd959c2e249a989d401e20fc95524%40thread.tacv2/conversations?groupId=81ffa3c7-aa45-454a-b495-7f43c78e5024&amp;amp;tenantId=1d884f12-a0d7-42f0-8b15-3a91c853bcb5&#34;&gt;link&lt;/a&gt;) to facilitate course related discussion.  Discussions are encouraged to be posted on the &amp;ldquo;QA&amp;rdquo; channel from Teams. Private instant messages can be sent directly to your recipient by search your recipient&amp;rsquo;s name on the &amp;ldquo;search&amp;rdquo; bar.&lt;/p&gt;
 &lt;h2 id=&#34;attendance-policies&#34;&gt;Attendance Policies&lt;/h2&gt;
-&lt;p&gt;Attendance is expected of every student at every lecture. Students are responsible for all content covered in class as well as assigned book chapters. Due to their nature, pop quizzes cannot be made up.&lt;/p&gt;
+&lt;p&gt;Attendance is expected of every student at every lecture. Students are responsible for all content covered in class as well as assigned book chapters. Pop quizzes cannot be made up, but your two lowest pop quiz scores are dropped.&lt;/p&gt;
 &lt;p&gt;Except in the case of documented emergencies, neither exams nor in-class labs can be made up afterwards.  For excused absences, students must arrange to take the exam or do the lab before the normally scheduled time.  Arrangements must be made with the instructor at least two weeks prior to the scheduled time.&lt;/p&gt;
-&lt;p&gt;Students are expected to maintain an attitude of respect at all times toward their colleagues, the equipment, and the instructor.  Cell phones and similar devices is prohibited from using during lecturing time.  Students who use offensive language, misuse computing facilities, or are otherwise disruptive of the classroom will be asked to leave.&lt;/p&gt;
+&lt;p&gt;Students are expected to maintain an attitude of respect at all times toward their colleagues, the equipment, and the instructor.  Cell phones and similar devices may not be used during lectures, except in activities led by the instructor, such as the Day 1 game.  Students who use offensive language, misuse computing facilities, or are otherwise disruptive of the classroom will be asked to leave.&lt;/p&gt;
 &lt;h2 id=&#34;statement-on-school-closure&#34;&gt;Statement on School Closure&lt;/h2&gt;
 &lt;p&gt;In the event that classes do not meet because Elizabethtown College is closed or delayed due to inclement weather or some other emergency, the slides that would have been covered during the missed classes will be posted through Canvas.  Students are expected to do the assigned reading, review the slides, and e-mail the instructor with any questions. There will also be an opportunity to ask questions about the material when classes resume.&lt;/p&gt;
 &lt;p&gt;If a scheduled exam or lab is missed, it will normally be made up on the day that classes resume.  If the College is closed on a day when a project is due, the project due date will also normally be extended until the day when classes resume.  If circumstances render either of these makeup policies unreasonable, the instructor will send an e-mail explaining an alternative makeup opportunity to each student’s Elizabethtown e-mail account.&lt;/p&gt;
@@ -1065,7 +1065,8 @@ Each assignment will be given near the beginning of a class and must be uploaded
       <description>&lt;h2 id=&#34;grading-weights&#34;&gt;Grading Weights&lt;/h2&gt;
 &lt;p&gt;The final grade for this course depends upon the grades and scores earned on course components weighted as follows:&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;10%&lt;/strong&gt;: Roll call and pop quizzes.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;5%&lt;/strong&gt;: Roll call and pop quizzes. Your two lowest pop quiz scores are dropped.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;5%&lt;/strong&gt;: &lt;a href=&#34;https://Peilong.github.io/courses/cs230/build/&#34;&gt;Build Your Computer&lt;/a&gt; map: 1% for each of the five parts you light at the Standard level, any time before the last day of classes. If a part never opens, everyone gets its 1%.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;35%&lt;/strong&gt;: 5 team projects.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;15%&lt;/strong&gt;: 3 individual homework.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;25%&lt;/strong&gt;: 2 midterm exams.&lt;/li&gt;
@@ -1158,11 +1159,13 @@ Each assignment will be given near the beginning of a class and must be uploaded
 &lt;h3 id=&#34;2-clan-formation--leadership&#34;&gt;2. Clan Formation &amp;amp; Leadership&lt;/h3&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Structure:&lt;/strong&gt; Each Clan has 4 students, including one Leader.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;The Draft (Quiz 0):&lt;/strong&gt; On Day 1, students complete &lt;em&gt;Quiz 0&lt;/em&gt; to nominate a Leader and a Co-leader. You may nominate yourself.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The Day 1 Game:&lt;/strong&gt; On Day 1, the class plays ten short questions together. The answers are not graded, and they are erased once the Clans are set.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Leaders:&lt;/strong&gt; The players with the most points are privately invited to lead, one per Clan. Speed does not count. Ties are settled by a bonus question, then a random draw. Anyone can decline, and the invitation goes to the next player.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Joining a Clan:&lt;/strong&gt; Students choose their own Clan. The game keeps Clans equal in size (within one member) and balanced in preparation, so open seats differ from student to student. You can switch until the Clans are locked at the end of the game.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Co-leader:&lt;/strong&gt; Each Clan elects its Co-leader by secret vote. A tie is voted on once more, then drawn at random.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Missed Day 1?&lt;/strong&gt; You join one of the Clans with an open seat.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Succession:&lt;/strong&gt;
 &lt;ul&gt;
-&lt;li&gt;In a tie, the Instructor decides.&lt;/li&gt;
-&lt;li&gt;The runner-up becomes the Co-leader.&lt;/li&gt;
 &lt;li&gt;If the Leader steps down or is replaced, the Co-leader takes over the role and earns the perks from then on.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
@@ -6668,6 +6671,27 @@ Download VS Code from: &lt;a href=&#34;https://code.visualstudio.com/download&#3
     </item>
     
     <item>
+      <title>Build Your Computer</title>
+      <link>https://Peilong.github.io/courses/cs230/build/</link>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 -0500</pubDate>
+      <guid>https://Peilong.github.io/courses/cs230/build/</guid>
+      <description>&lt;h2 id=&#34;how-it-works&#34;&gt;How it works&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Your map shows how far you are.&lt;/strong&gt; The computer has five parts, one per project: logic gates, ALU, memory, assembly, and the full computer. A part lights up when you finish its &lt;strong&gt;Standard&lt;/strong&gt; level. Your progress is saved to your code, so you can switch devices anytime.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The questions adjust to you.&lt;/strong&gt; Two right answers in a row move you up a level. Two misses in a row give you an easier question on the same skill. &lt;strong&gt;Expert&lt;/strong&gt; is there if you want more.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Your class can see your machine.&lt;/strong&gt; Classmates see your nickname and which parts you have lit. They never see your misses, your scores or your real name. You can hide yourself from the list at any time.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Your hero and your Clan come from Day 1.&lt;/strong&gt; You make your hero in the first class, and you can change it at any time under Your settings.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Your hero code is your key.&lt;/strong&gt; The page makes a private code for you when you join. Submit it once in Canvas so Dr. Li can give you credit, and use it to sign in on any other device.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;You can always come back.&lt;/strong&gt; Try as many questions as you like. Every try is a new question, there is no clock, and a miss never takes away anything you have earned.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;how-it-counts&#34;&gt;How it counts&lt;/h2&gt;
+&lt;p&gt;Each part you light is worth 1% of your course grade, up to 5%. Only the Standard level counts, so Expert is never needed for credit. See &lt;a href=&#34;https://Peilong.github.io/courses/cs230/grading/&#34;&gt;Grading Policies&lt;/a&gt; for the rest of the course grade.&lt;/p&gt;
+&lt;h2 id=&#34;writing-expressions&#34;&gt;Writing expressions&lt;/h2&gt;
+&lt;p&gt;Use &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt; and &lt;code&gt;c&lt;/code&gt; with &lt;code&gt;AND&lt;/code&gt;, &lt;code&gt;OR&lt;/code&gt;, &lt;code&gt;NOT&lt;/code&gt; and parentheses. Shorter forms work too: &lt;code&gt;ab&#39; + c&lt;/code&gt;, &lt;code&gt;a &amp;amp; !b | c&lt;/code&gt; and &lt;code&gt;Or(And(a, Not(b)), c)&lt;/code&gt; all mean the same thing. A typing mistake never counts as a miss.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
       <title>Bit Flip</title>
       <link>https://Peilong.github.io/games/bitflip/</link>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
@@ -6776,6 +6800,14 @@ everywhere, so they can need many more slots.&lt;/p&gt;
       <link>https://Peilong.github.io/publication/2027-sigcse-jayquery/</link>
       <pubDate>Thu, 18 Feb 2027 00:00:00 +0000</pubDate>
       <guid>https://Peilong.github.io/publication/2027-sigcse-jayquery/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Class screen</title>
+      <link>https://Peilong.github.io/courses/cs230/screen/</link>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 -0500</pubDate>
+      <guid>https://Peilong.github.io/courses/cs230/screen/</guid>
       <description></description>
     </item>
     

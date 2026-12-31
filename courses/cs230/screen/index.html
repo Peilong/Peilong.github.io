@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <title>CS 230: Day 1</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@600&family=Rubik:wght@500;600;700&family=Titan+One&display=swap">
+  <link rel="stylesheet" href="/games/day1/day1.73c3e8520b7818c6108ee13e08f7fe29d7c6b89ea42c5a5d836f184de4344920.css" integrity="sha256-c8PoUgt4GMYQjuE&#43;CPf&#43;KdfGuJ6kLFpdg28YTeQ0SSA=">
+  <style>body { margin: 0; }</style>
+</head>
+<body>
+<main class="d1 d1-screen" id="d1-screen" data-phase="wait" data-api="https://bitflip-leaderboard.bitflip-leaderboard.workers.dev" data-join="/courses/cs230/build/">
+  <canvas data-arena aria-hidden="true"></canvas>
+  <div class="d1-tags" data-tags hidden></div>
+  <section data-p-wait hidden><p class="d1-wait d1-panel" data-wait></p></section>
+  <section data-p-lobby hidden>
+    <div class="d1-join d1-panel">
+      <h1>Join with your phone</h1>
+      <div class="d1-paper" data-qr></div>
+      <p class="d1-address"><span data-address></span><small>No camera? Class code <b data-room></b></small></p>
+      <ul>
+        <li>Scan the code and make your hero.</li>
+        <li>Ten quick questions, all of us against the Golem. No grade.</li>
+        <li>Classmates never see your answers. Dr. Li can match a hero to a name.</li>
+        <li>Top players are privately invited to lead a Clan. Leaders can earn bonus points. You can say no.</li>
+      </ul>
+    </div>
+    <p class="d1-count d1-panel"><b data-joined>0</b><span data-joined-word></span></p>
+  </section>
+  <section data-p-ask hidden>
+    <div class="d1-ask">
+      <div class="d1-panel">
+        <div class="d1-ask-top"><span data-qno></span><div class="d1-clock" data-clock><span data-answered></span><div class="d1-bar"><i data-bar></i></div><b data-left></b></div></div>
+        <h2 data-qtext></h2>
+        <pre data-qcode hidden></pre>
+        <ol data-choices></ol>
+      </div>
+      <p class="d1-explain d1-paper" data-explain hidden></p>
+    </div>
+  </section>
+  <div class="d1-hp d1-panel" data-hpbar role="img" hidden>Glitch Golem<div><i data-hp></i></div></div>
+  <section data-p-leaders hidden><div class="d1-lead d1-panel"><h2 data-l-title></h2><p data-l-text></p><ul data-l-list></ul></div></section>
+  <section data-p-camps hidden><div class="d1-camps"><header class="d1-panel"><h2 data-c-title></h2><p data-c-text></p></header><ul data-c-list></ul></div></section>
+  <p class="d1-offline" data-offline hidden>Reconnecting…</p>
+</main>
+
+<script src="/games/shared.39b92f4c7f67df4e692be0ac2190dd0eb521674cbbd7c9f2fe1e70b6455507f1.js" integrity="sha256-ObkvTH9n305pK&#43;CsIZDdDrUhZ0y718ny/h5wtkVVB/E="></script>
+<script src="/games/day1/vendor/three-lite.a5fffaf2d4d633f197e2eed12884a63dc1826e6c51fb130ef01349ee30882833.js" integrity="sha256-pf/68tTWM/GX4u7RKISmPcGCbmxR&#43;xMO8BNJ7jCIKDM="></script>
+<script src="/games/day1/vendor/qr.51a1a8d9a81fb2d640c32f510ef2ec06c76b8f77940eaa27a2212bca676c56b1.js" integrity="sha256-UaGo2agfstZAwy9RDvLsBsdrj3eUDqonoiErymdsVrE="></script>
+<script src="/games/day1/hero.fd54106382bc5398fa2f41bfb4dfc6ca08670ae1f29b0dca0b904eb3e2cc55e8.js" integrity="sha256-/VQQY4K8U5j6L0G/tN/GyghnCuHymw3KC5BOs&#43;LMVeg="></script>
+<script src="/games/day1/arena.d8dd63ede005052c1e6f4011cc974c0106dc6eebde6b82ba67f89d87d02e6833.js" integrity="sha256-2N1j7eAFBSweb0ARzJdMAQbcbuvea4K6Z/idh9AuaDM="></script>
+<script src="/games/day1/screen.cad49c307e728bafee714317bb98a658443379f22d5d094e36bc403529b6bc62.js" integrity="sha256-ytScMH5yi6/ucUMXu5imWEQzefItXQlONrxANSm2vGI="></script>
+</body>
+</html>
